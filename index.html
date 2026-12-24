@@ -19,8 +19,9 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset
 .up{color:var(--g)}.dn{color:var(--r)}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @keyframes pulse{0%{transform:scale(.5);opacity:.5}100%{transform:scale(1.6);opacity:0}}
-.cpy{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin-left:5px;border-radius:7px;border:1px solid #e0e3eb;background:#fff;color:#387ed1;flex:0 0 auto;vertical-align:middle}
-.sd.l .row b.sm1{font-size:12.5px!important;letter-spacing:-.2px}.sd.l .row b.sm2{font-size:11.2px!important;letter-spacing:-.3px}.sd.l .row{gap:6px}
+.ahl{display:inline-flex;align-items:center;gap:8px;min-width:0}.aht{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cpt{font-size:11.5px;font-weight:700;margin-left:4px}
+.cpy{display:inline-flex;align-items:center;justify-content:center;height:24px;padding:0 8px;flex:none;border-radius:6px;border:1px solid #e0e3eb;background:#fff;color:#387ed1;flex:0 0 auto;vertical-align:middle}
+.ac .sd.l .row b.sm1{font-size:12.5px!important;letter-spacing:-.2px}.ac .sd.l .row b.sm2{font-size:11.2px!important;letter-spacing:-.3px}.sd.l .row{gap:5px}.ac .am{grid-template-columns:minmax(0,1.75fr) auto minmax(0,.95fr)}.sd.l .lg{width:26px;height:26px}.sd.l .edge{width:6px}
 .cpy:active{background:#eef4fc}.cpy.ok{color:#1e9e4f;border-color:#bfe3cc;background:#effaf3}
 #cptoast{position:fixed;left:50%;bottom:86px;transform:translate(-50%,12px);background:#2b2b2b;color:#fff;font-size:13px;font-weight:600;padding:9px 14px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:9999;white-space:nowrap}
 #cptoast.on{opacity:1;transform:translate(-50%,0)}
@@ -1944,9 +1945,9 @@ function card(c, i) {
     : `<span class="fl">${hz}<span class="lvt">Signal</span></span><span class="fr">${c.demo ? 'Sample · ' : ''}${esc(ago(tOf(c)))}</span>`;
   return `<button class="ac ${live ? 'islive' : ''} ${res(c) ? 'done' : ''} ${animOn ? '' : 'na'}" data-id="${esc(c.id)}" style="animation-delay:${Math.min(i, 8) * 50}ms">
     ${live ? `<div class="lvbar"><span><i></i>LIVE NEWS</span><span class="lva">${ic('clock', 12)}<b class="ntm"><small class="ntl">News</small> ${esc(new Date(tOf(c)).toLocaleTimeString('en-IN', {hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata'}).toUpperCase())}</b><span class="nag">· ${esc(ago(tOf(c)))}</span></span></div>` : res(c) ? `<div class="lvbar clz"><span>${ic('check', 12)}CLOSED</span><em class="clh">${c.horizon === 'Intraday' ? 'Intraday' : 'BTST'}</em><span class="lva">${ic('clock', 12)}${esc(soldAt(c).replace('Sold next day · ', 'Next day · '))}</span></div>` : ''}
-    <div class="ah"><span>${esc(cat(c))} · ${esc(c.exchange === 'BSE' ? 'BSE' : 'NSE')}</span><span class="dt2">Details<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></span></div>
+    <div class="ah"><span class="ahl"><span class="aht">${esc(cat(c))} · ${esc(c.exchange === 'BSE' ? 'BSE' : 'NSE')}</span><span class="cpy" role="button" aria-label="Copy ${esc(c.symbol)}" data-csym="${esc(c.symbol)}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><span class="cpt">Copy</span></span></span><span class="dt2">Details<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></span></div>
     <div class="am">
-      <div class="sd l"><small>${esc((c.name || '').replace(/[-\s]*\$$/, '').replace(/ (Ltd|Limited)\.?$/i, ''))}</small><div class="row"><i class="edge" style="background:${col}"></i><span class="lg" style="color:${col}">${esc(String(c.symbol).slice(0, 2))}${limg(c.symbol)}</span><b class="${String(c.symbol).length > 9 ? 'sm2' : String(c.symbol).length > 7 ? 'sm1' : ''}">${esc(c.symbol)}</b><span class="cpy" role="button" aria-label="Copy ${esc(c.symbol)}" data-csym="${esc(c.symbol)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg></span></div></div>
+      <div class="sd l"><small>${esc((c.name || '').replace(/[-\s]*\$$/, '').replace(/ (Ltd|Limited)\.?$/i, ''))}</small><div class="row"><i class="edge" style="background:${col}"></i><span class="lg" style="color:${col}">${esc(String(c.symbol).slice(0, 2))}${limg(c.symbol)}</span><b class="${String(c.symbol).length > 9 ? 'sm2' : String(c.symbol).length > 7 ? 'sm1' : ''}">${esc(c.symbol)}</b></div></div>
       <div class="mid num">${big}</div>
       <div class="sd r"><small class="imp ${sell ? 'n' : vs ? 'v' : ''}">${sell ? 'Negative news' : vs ? 'Very high impact' : 'High impact'}</small><div class="row"><b class="${sell ? 'dn' : 'up'}">${Math.min(5, Number(c.strength) || 4)}/5</b><span class="lg bolt${sell ? ' sl' : ''}" style="color:${scol}"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><i class="edge" style="background:${scol}"></i></div></div>
     </div>
@@ -2315,7 +2316,7 @@ function renderAcct() {
     <div class="agrp" style="margin-top:14px">
     ${row('out', 'Log out', 'Remove your details from this phone', 'data-lo="1"', '', 'r')}
     </div>
-    <p class="ver">Munafa365 · v115</p>`;
+    <p class="ver">Munafa365 · v116</p>`;
 }
 
 function openPage(h, back) {
@@ -2504,7 +2505,7 @@ function go(p) {
 }
 document.addEventListener('click', (e) => {
   const cs = e.target.closest('[data-csym]'); if (cs) { e.preventDefault(); e.stopPropagation(); const t = cs.dataset.csym; try { if (window.NT && NT.copy) NT.copy(t); else navigator.clipboard.writeText(t); } catch (er) {}
-    cs.classList.add('ok'); cs.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    cs.classList.add('ok'); cs.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="cpt">Copied</span>';
     let tt = document.getElementById('cptoast'); if (!tt) { tt = document.createElement('div'); tt.id = 'cptoast'; document.body.appendChild(tt); }
     tt.textContent = t + ' copied — paste in Zerodha'; tt.className = 'on'; clearTimeout(tt._h); tt._h = setTimeout(() => { tt.className = ''; }, 1800); return; }
   if (e.target.closest('[data-scroll]')) { const t = document.querySelector('#p-home .sec'); if (t) window.scrollTo({top: t.getBoundingClientRect().top + scrollY - 70, behavior: 'smooth'}); return; }
@@ -2561,6 +2562,10 @@ getData().then(boot).catch(() => { $('feed').innerHTML = '<div class="empty"><di
 setInterval(() => window.ntReload(), 45000);
 setInterval(() => { if (D && $('sheet').hidden) render(); }, 30000);
 }
+
+function fitSyms() { document.querySelectorAll('.ac .sd.l .row > b').forEach((b) => { if (b.dataset.fit) return; b.dataset.fit = 1; let f = parseFloat(getComputedStyle(b).fontSize) || 14; let n = 0; while (b.scrollWidth > b.clientWidth + 1 && f > 9.5 && n++ < 12) { f -= 0.5; b.style.setProperty('font-size', f + 'px', 'important'); b.style.letterSpacing = '-.3px'; } }); }
+new MutationObserver(() => requestAnimationFrame(fitSyms)).observe(document.documentElement, {childList: true, subtree: true});
+window.addEventListener('resize', () => { document.querySelectorAll('.ac .sd.l .row > b').forEach((b) => { delete b.dataset.fit; b.style.removeProperty('font-size'); }); fitSyms(); });
 </script>
 </body>
 </html>
