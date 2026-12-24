@@ -689,7 +689,7 @@ main{padding:0 18px 96px}
 .gw .eq{height:70px;margin-top:6px}
 /* nav + sheet */
 .bn{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-.bn .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.bn .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
 .bt{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:60px;justify-content:center;font-size:12px;color:#7a8191;text-align:center}
 .bt svg{width:24px;height:24px}
 .bt[aria-current=page]{color:var(--acc);font-weight:500}
@@ -1999,6 +1999,67 @@ img{-webkit-user-drag:none}
 #sheet .faq summary::after{content:'';width:8px;height:8px;border-right:2px solid #98a2b3;border-bottom:2px solid #98a2b3;transform:rotate(45deg);margin-top:3px;flex:none;transition:transform .2s}
 #sheet .faq details[open] summary::after{transform:rotate(225deg);margin-top:7px}
 #sheet .faq details p{margin:0 0 14px;font:400 13px/1.55 'Inter',sans-serif;color:#667085}
+
+/* ---- profile = Sathi "me" page ---- */
+#p-acct .mec{display:grid;justify-items:center;text-align:center;padding:22px 16px 16px;border:1px solid #eaecf0;border-radius:22px;background:#fff;box-shadow:0 16px 32px -26px rgba(16,24,40,.4)}
+.meph{width:104px;height:104px;border-radius:50%;padding:5px;background:conic-gradient(#2f6fc4 var(--p),#e4e7ec 0);display:grid;box-sizing:border-box}
+.meph b{display:grid;place-items:center;border-radius:50%;border:3px solid #fff;background:#eef5fd;color:#1f5fb0;font:800 32px 'Inter',sans-serif}
+#p-acct .mec h2{display:flex;align-items:center;gap:6px;margin:12px 0 2px;font:700 21px 'Inter',sans-serif;color:#101828}
+#p-acct .mec>small{display:flex;align-items:center;gap:5px;color:#667085;font:400 13px 'Inter',sans-serif}
+.mest{margin-top:8px;font:400 12px 'Inter',sans-serif;color:#667085}.mest b{color:#2f6fc4;font-weight:600}
+.mebt{display:flex;gap:10px;margin-top:14px;width:100%}
+.mebt button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:42px;border:1px solid #d0d5dd;border-radius:12px;background:#fff;font:600 13.5px 'Inter',sans-serif;color:#101828}
+.mebt button:first-child{background:#2f6fc4;border-color:#2f6fc4;color:#fff}
+.meplus{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;padding:13px 14px;border:1px solid #bfd6fb;border-radius:18px;background:linear-gradient(135deg,#eff6ff,#dbeafe);text-align:left;font-family:'Inter',sans-serif}
+.meplus>span{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#4f8fe6,#2f6fc4);color:#fff;flex:none}
+.meplus div{flex:1;min-width:0}.meplus b{display:block;font-size:14.5px;color:#1a4f94}.meplus small{font-size:12px;color:#1f5fb0}.meplus em{font-style:normal;font-size:12.5px;font-weight:700;color:#1f5fb0;flex:none}
+.mewal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.mewal button{display:grid;justify-items:center;gap:3px;padding:14px 4px 11px;border:1px solid #eaecf0;border-radius:18px;background:#fff;font-family:'Inter',sans-serif}
+.mewal span{position:relative;overflow:hidden;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:#fff;margin-bottom:4px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 8px 18px -8px rgba(16,24,40,.5)}
+.mewal span::after{content:'';position:absolute;inset:0 0 50% 0;background:linear-gradient(180deg,rgba(255,255,255,.35),transparent)}
+.mewal span svg{position:relative;z-index:1}
+.mewal .w1{background:linear-gradient(145deg,#6ea8f5,#1f5fb0)}.mewal .w2{background:linear-gradient(145deg,#6cc6ff,#1a7dff)}.mewal .w3{background:linear-gradient(145deg,#5fd9a8,#12a56f)}
+.mewal b{font:800 17px 'Inter',sans-serif;color:#101828}.mewal small{font:500 11.5px 'Inter',sans-serif;color:#667085}
+/* plan sheet: light Sathi card instead of dark blue */
+#sheet .sw{background:linear-gradient(135deg,#eff6ff,#dbeafe);color:#1a4f94;border:1px solid #bfd6fb;box-shadow:0 16px 32px -26px rgba(16,24,40,.4)}
+#sheet .sw::after{background:radial-gradient(circle,rgba(47,111,196,.12),transparent 70%)}
+#sheet .sw .swb{background:#fff;color:#067647}#sheet .sw .swd b{color:#101828}#sheet .sw .swd span,#sheet .sw .swf{color:#1f5fb0;opacity:1}
+#sheet .sw .swbar{background:#c7dbf7}#sheet .sw .swbar i{background:linear-gradient(90deg,#4f8fe6,#2f6fc4)}
+#sheet .sw.off{background:linear-gradient(135deg,#f9fafb,#eef2f6);color:#344054;border-color:#e4e7ec}
+
+/* ---- home signal lists ---- */
+.hsx{margin:0 0 12px;padding:4px 0;border:1px solid #eaeef4;border-radius:14px;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.04);animation:xin .3s ease-out both;font-family:'Inter',system-ui,sans-serif}
+.hsh{display:flex;align-items:center;gap:10px;padding:10px 12px 8px}.hsh b{display:block;font-size:14px;color:#101828}.hsh small{font-size:11.5px;color:#98a2b3}
+.hsi{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none}.hsi.o{background:#fff6e5;color:#c4730a}.hsi.b{background:#eef5fd;color:#2f6fc4}
+.hsr{display:flex;align-items:center;gap:10px;padding:9px 12px;border-top:1px solid #f2f4f7}
+.hav{position:relative;width:34px;height:34px;border-radius:50%;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c);display:grid;place-items:center;flex:none;overflow:hidden}.hav b{font:700 12px 'Inter',sans-serif}
+.hav .lgi{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:4px;box-sizing:border-box}
+.hsn{flex:1;min-width:0;display:grid}.hsn b{font:700 14px 'Inter',sans-serif;color:#101828;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hsn small{font:400 11.5px 'Inter',sans-serif;color:#98a2b3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hpx{font:600 12.5px 'Inter',sans-serif;color:#344054}.hpx.g{color:#067647}.hpx.r{color:#b42318}
+.hsp{display:inline-flex;align-items:center;gap:3px;height:28px;padding:0 10px;border-radius:8px;font:800 12px 'Inter',sans-serif;letter-spacing:.3px}.hsp.b{background:#e8f7ef;color:#0a8a4a}.hsp.s{background:#fdecec;color:#c8322d}
+.hcp{width:30px;height:30px;border-radius:8px;border:1px solid #eaecf0;background:#fff;color:#667085;display:grid;place-items:center;flex:none}
+/* smoother everywhere */
+html{scroll-behavior:smooth}
+.ac,.hsx,.xc,.mec,.meplus,.mewal button,.agrp,.alc{transition:transform .18s ease,box-shadow .2s ease}
+.ac:active,.mewal button:active,.meplus:active,.hsr:active{transform:scale(.985)}
+.pg{animation:pgin .25s ease-out}@keyframes pgin{from{opacity:.4;transform:translateY(4px)}}
+
+/* calmer home: slim live strip instead of big scanning banner */
+.sc3.tsc .tsm,.sc3.tsc .scq,.sc3.tsc .sc3t,.sc3.tsc .tsg{display:none!important}
+.sc3.tsc{padding:10px 12px!important;min-height:0!important;border-radius:14px!important}
+.sc3.tsc .sc3h{gap:10px!important;align-items:center!important}
+.sc3.tsc .rdr{width:30px!important;height:30px!important;transform:none!important}
+.sc3.tsc .sc3h b{font-size:14px!important;line-height:1.2!important}.sc3.tsc .sc3h b em{font-size:14px!important}
+.sc3.tsc .tssc{font-size:10px!important}
+#feed .ac{margin-bottom:12px!important}
+.hsr{padding:10px 12px}
+
+.nsig{display:flex;align-items:center;gap:12px;padding:14px;margin-bottom:10px;border:1px solid #eaeef4;border-radius:14px;background:#fff;text-decoration:none;color:inherit;font-family:'Inter',sans-serif;box-shadow:0 1px 2px rgba(16,24,40,.04);animation:xin .3s ease-out both}
+.nar{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}
+.nsig.b .nar{background:#e8f7ef;color:#0a8a4a}.nsig.s .nar{background:#fdecec;color:#c8322d}
+.nmid{flex:1;min-width:0;display:grid;gap:2px}.nmid b{font:800 16px 'Inter',sans-serif;letter-spacing:.2px}.nsig.b .nmid b{color:#0a8a4a}.nsig.s .nmid b{color:#c8322d}
+.nmid small{font:500 12px 'Inter',sans-serif;color:#98a2b3}
+.nrt{display:grid;justify-items:end;gap:2px}.nrt b{font:700 14px 'Inter',sans-serif;color:#101828}.nrt small{font:600 12px 'Inter',sans-serif;color:#667085}
 </style>
 <header class="hd"><div class="wrap"><div class="hd1">
   <div class="brand"><span class="av"><svg width="27" height="27" viewBox="0 0 512 512" aria-hidden="true"><path d="M112 392V170l60-20 84 120 96-152 58-18v292h-60V232l-94 140-84-120v140z" fill="#00a86b"/><path d="M352 118l58-18v60z" fill="#007a52"/></svg></span><span class="bn1">Munafa<em>365</em></span></div>
@@ -2026,6 +2087,7 @@ img{-webkit-user-drag:none}
     </div>
     <div id="topscan"></div>
     <div class="sec"><h2>Alerts</h2><div class="lt" id="lt"><button data-lt="live" aria-pressed="true"><i></i>Today</button><button data-lt="30" aria-pressed="false">Last 30 days</button></div></div>
+    <div id="xtra"></div>
     <div id="emp"></div>
     <div id="feed"></div>
   </section>
@@ -2056,7 +2118,6 @@ img{-webkit-user-drag:none}
 <div id="sheet" hidden><div class="sh-bg" data-close></div><div class="sh-c" role="dialog" aria-modal="true" aria-label="Details"><div class="grab"></div><button class="xb" data-close aria-label="Close">✕</button><div id="sb"></div></div></div>
 <nav class="bn" aria-label="Main"><div class="wrap">
   <button class="bt" data-p="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
-  <button class="bt" data-p="pre"><span class="btw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2M4.9 6.9l1.4 1.4M19.1 6.9l-1.4 1.4M3 15h18M7 15a5 5 0 0 1 10 0M5 19h14"/></svg><i class="bdot" id="dot-pre" hidden></i></span>Pre-open</button>
   <button class="bt" data-p="news"><span class="btw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v3M7 14v4M17 6v3M17 17v4"/><rect x="5" y="6" width="4" height="8" rx="1"/><rect x="15" y="9" width="4" height="8" rx="1"/></svg><i class="bdot" id="dot-news" hidden></i></span>Market</button>
   <button class="bt" data-p="rec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>Record</button>
   <button class="bt" data-p="acct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Account</button>
@@ -2169,6 +2230,27 @@ function sampleToday(d) {
 }
 let view = 'live', moreT = false;
 const dayName = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'});
+
+/* ---- Home: pre-open + world stocks as clear BUY/SELL signals (no reading) ---- */
+const sigPill = (up) => `<span class="hsp ${up ? 'b' : 's'}">${up ? '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg>BUY' : '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>SELL'}</span>`;
+function homeExtra() {
+  const el = $('xtra'); if (!el) return;
+  if (!active() || view !== 'live' || !D) { el.innerHTML = ''; return; }
+  const now = Date.now(), hh = Number(new Date(now + 330 * 60000).toISOString().slice(11, 13));
+  const P = (D.preopen || []).filter((x) => { const t = tsOf(x.news_date, x.news_time); return now - t < (hh < 10 ? 20 : 9) * 3600e3; })
+    .filter((x) => !zone || zone !== 'Intraday').slice(0, 4);
+  const seen = new Set(), W = [];
+  (D.world || []).filter((w) => now - tsOf(w.date, w.time) < 14 * 3600e3).forEach((w) => (w.effects || []).forEach((f) => (f.stocks || []).slice(0, 4).forEach((x) => {
+    if (seen.has(x.s) || W.length >= 4) return; seen.add(x.s); W.push({s: x.s, p: x.p, up: f.side === 'BUY', sec: (f.sector || '').split(/[(,·]/)[0].trim(), u: link(w.source_url)}); })));
+  const row = (sym, sub, up, right, extra) => `<div class="hsr"><span class="hav" style="--c:${avC(sym)}"><b>${esc(String(sym).slice(0, 2))}</b>${limg(sym)}</span>
+      <div class="hsn"><b>${esc(sym)}</b><small>${esc(sub)}</small></div>${right}${sigPill(up)}<button class="hcp" data-csym="${esc(sym)}" aria-label="Copy ${esc(sym)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>`;
+  let h = '';
+  if (P.length) h += `<section class="hsx"><div class="hsh"><span class="hsi o">${SVGI.sun}</span><div><b>Kal subah ke liye</b><small>Pre-open · 9:15 par</small></div></div>
+    ${P.map((x) => row(x.symbol, (x.name || '').replace(/ (Ltd|Limited)\.?$/i, ''), x.call !== 'SELL', `<span class="hpx num">₹${px(x.close)}</span>`)).join('')}</section>`;
+  if (W.length) h += `<section class="hsx"><div class="hsh"><span class="hsi b">${SVGI.globe}</span><div><b>Videshi khabar ka asar</b><small>In shares par asar ho sakta hai</small></div></div>
+    ${W.map((x) => row(x.s, x.sec, x.up, x.p != null ? `<span class="hpx num ${x.p >= 0 ? 'g' : 'r'}">${x.p > 0 ? '+' : ''}${Number(x.p).toFixed(1)}%</span>` : '')).join('')}</section>`;
+  el.innerHTML = h;
+}
 function renderHome() {
   try { bannerScan(); } catch (e) {}
   const all = sigs(), today = istDate(Date.now());
@@ -2177,6 +2259,7 @@ function renderHome() {
   document.querySelectorAll('#lt button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lt === view));
   requestAnimationFrame(() => { const lt = $('lt'), a = lt && lt.querySelector('[aria-pressed=true]'); if (a) { lt.style.setProperty('--lx', a.offsetLeft + 'px'); lt.style.setProperty('--lw', a.offsetWidth + 'px'); } });
   $('seg').style.display = $('lt').style.display = active() ? '' : 'none';
+  try { homeExtra(); } catch (e) {}
   if (!active()) { $('emp').innerHTML = ''; $('feed').innerHTML = lockHtml('home'); return; }
   const L = filtered();
   if (view === 'live') {
@@ -2452,17 +2535,18 @@ function renderAcct() {
   const row = (k, t, d, attr, right, c) => `<button class="arow" ${attr}><span class="ai ${c || ''}">${ic(k)}</span><span class="at"><b>${t}</b><small>${d}</small></span>${right || '<span class="ar">›</span>'}</button>`;
   $('acctbody').innerHTML = `
     <h1 class="t nwh">Profile</h1>
-    <div class="sp1">
-      <span class="sav ${on ? 'on' : ''}">${esc(ini)}</span>
-      <div class="spnm"><b>${esc(p.name || 'Your name')}${on ? '<svg width="17" height="17" viewBox="0 0 24 24"><path fill="#387ed1" d="M12 1l2.6 2.2 3.4-.4 1 3.3 3 1.7-1.3 3.2 1.3 3.2-3 1.7-1 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-1-3.3-3-1.7L3.3 13 2 9.8l3-1.7 1-3.3 3.4.4z"/><path d="M7.5 12.2l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>' : ''}</b><small>${esc(mask)}</small><small class="spid">ID ${esc(memberId(p.phone))}</small></div>
-      <button class="spe" data-edit="1" aria-label="Edit profile">${ic('pen', 17)}</button>
+    <div class="mec">
+      <div class="meph" style="--p:${on ? Math.round(Math.min(100, dl / tot * 100)) : 0}%"><b>${esc(ini)}</b></div>
+      <h2>${esc(p.name || 'Your name')}${on ? '<svg width="19" height="19" viewBox="0 0 24 24"><path fill="#2f6fc4" d="M12 1l2.6 2.2 3.4-.4 1 3.3 3 1.7-1.3 3.2 1.3 3.2-3 1.7-1 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-1-3.3-3-1.7L3.3 13 2 9.8l3-1.7 1-3.3 3.4.4z"/><path d="M7.5 12.2l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>' : ''}</h2>
+      <small>${ic('phone', 14)}${esc(mask)}</small>
+      <div class="mest">ID <b>${esc(memberId(p.phone))}</b> · Member since <b>${new Date(since).toLocaleDateString('en-IN', {month: 'short', year: 'numeric'})}</b></div>
+      <div class="mebt"><button data-edit="1">${ic('pen', 16)}Edit profile</button><button data-help="1">${ic('chat', 16)}Help</button></div>
     </div>
-    <div class="sw sw2 ${on ? '' : 'off'}">
-      <div class="swt"><span class="swb"><i></i>${on ? 'Active' : pend ? 'Under review' : 'Not active'}</span><span class="swl">Munafa <b>Pro</b></span></div>
-      ${on ? `<div class="swd"><b class="num">${dl}</b><span>days left</span></div><div class="swbar"><i style="width:${Math.min(100, dl / tot * 100)}%"></i></div><div class="swf"><span>Valid till <b>${fmtD(pl.until)}</b></span><span>UPI · no auto-debit</span></div>
-        <button class="swv" data-sub="1">View plan</button>`
-      : `<div class="swd"><b class="num">₹${priceNow().toLocaleString('en-IN')}</b><span>/ month</span></div><div class="swf"><span>${firstTime() ? 'First month offer' : 'Live NSE + BSE alerts'}</span><span>${firstTime() ? 'then ₹' + PRICE2.toLocaleString('en-IN') + '/mo' : '30 days'}</span></div>
-        ${pend ? `<p class="swp">UTR ${esc(pend.utr)} · unlocks once approved</p>` : ''}<button class="swv" data-buy="1">${pend ? 'View payment' : 'Get Munafa Pro'}</button>`}
+    <button class="meplus" data-${on ? 'sub' : 'buy'}="1"><span>${ic(on ? 'shield' : 'bolt', 22)}</span><div><b>${on ? 'Munafa Pro · Active' : pend ? 'Payment under review' : 'Get Munafa Pro'}</b><small>${on ? 'Valid till ' + fmtD(pl.until) : '₹' + priceNow().toLocaleString('en-IN') + ' / month · UPI'}</small></div><em>${on ? 'View plan' : pend ? 'View' : 'Upgrade'} ›</em></button>
+    <div class="mewal">
+      <button data-sub="1"><span class="w1">${ic('cal', 22)}</span><b class="num">${on ? dl : 0}</b><small>Days left</small></button>
+      <button data-go="home"><span class="w2">${ic('bolt', 22)}</span><b class="num">${(sigs() || []).filter((c) => c.date === istDate(Date.now())).length}</b><small>Alerts today</small></button>
+      <button data-go="rec"><span class="w3">${ic('chart', 22)}</span><b class="num">${(() => { const R = (sigs() || []).filter(res); return R.length ? Math.round(R.filter((c) => c.net_pct > 0).length / R.length * 100) + '%' : '—'; })()}</b><small>Win rate</small></button>
     </div>
 
     ${alertCard()}
@@ -2481,7 +2565,7 @@ function renderAcct() {
     <div class="agrp" style="margin-top:14px">
     ${row('out', 'Log out', 'Remove your details from this phone', 'data-lo="1"', '', 'r')}
     </div>
-    <p class="ver">Munafa365 · v119</p>`;
+    <p class="ver">Munafa365 · v120</p>`;
 }
 
 function openPage(h, back) {
@@ -2671,7 +2755,7 @@ function newsNew(k) { if (!D) return false; const sa = seenAt(k);
   if (k === 'pre') return (D.preopen || []).some((x) => tsOf(x.news_date, x.news_time) > sa);
   if (k === 'mkt') return (D.feed || []).some((f) => f.symbol === 'NIFTY' && tsOf(f.date, f.time) > sa);
   return (D.world || []).some((w) => tsOf(w.date, w.time) > sa); }
-function navDots() { if (!D) return; const d = $('dot-news'); if (d) d.hidden = page === 'news' || !['mkt', 'wld'].some(newsNew); const q = $('dot-pre'); if (q) q.hidden = page === 'pre' || !newsNew('pre'); }
+function navDots() { if (!D) return; const d = $('dot-news'); if (d) d.hidden = page === 'news' || !['mkt', 'wld'].some(newsNew);  }
 
 const SVGI = {
   sun: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2M4.9 6.9l1.4 1.4M19.1 6.9l-1.4 1.4M3 15h18M7 15a5 5 0 0 1 10 0M5 19h14"/></svg>',
@@ -2716,38 +2800,40 @@ function renderPre() {
   });
   el.innerHTML = h + `<p class="xfoot">5%+ gap-up ho to peechha mat karo · Sirf jaankari, advice nahi</p>`;
 }
+const TOPICS = [[/repo|rbi|rate cut|rate hike|fed|fomc/i, 'Byaaj dar'], [/tariff|trade (deal|pact|war)|fta|export|import duty/i, 'Tariff / Vyapar'], [/war|strike|missile|military|attack|border|iran|israel|pakistan|china|russia|ukraine/i, 'Jung / Tanav'],
+  [/crude|oil|opec|brent|lng|gas/i, 'Kaccha tel'], [/sanction/i, 'Pratibandh'], [/fii|fpi|foreign investor/i, 'Videshi paisa'], [/gdp|growth|pmi|iip|inflation|cpi|wpi/i, 'Arthvyavastha'],
+  [/rupee|dollar/i, 'Rupaya'], [/budget|tax|gst|policy|scheme|government|minister|pm modi/i, 'Sarkar / Policy'], [/wall street|dow|nasdaq|s&p|global market/i, 'Global bazaar'], [/monsoon|imd/i, 'Monsoon'], [/sebi/i, 'SEBI']];
+const topicOf = (h) => (TOPICS.find(([rx]) => rx.test(h || '')) || [0, 'Badi khabar'])[1];
 function renderMkt() {
   const el = $('mktbody'); if (!el) return;
   if (!active()) { el.innerHTML = lockHtml('home'); return; }
-  const M = (D.feed || []).filter((f) => f.symbol === 'NIFTY').sort((a, b) => tsOf(b.date, b.time) - tsOf(a.date, a.time)).slice(0, 60);
-  let h = '';
-  if (!M.length) { el.innerHTML = emptyX(SVGI.chart, 'Abhi koi Nifty khabar nahi', 'Poore market ko hilane wali khabar yahan aayegi.'); return; }
-  let last = '';
+  const M = (D.feed || []).filter((f) => f.symbol === 'NIFTY' && (f.dir || f.nifty_chg != null)).sort((a, b) => tsOf(b.date, b.time) - tsOf(a.date, a.time)).slice(0, 40);
+  if (!M.length) { el.innerHTML = emptyX(SVGI.chart, 'Abhi koi Nifty signal nahi', 'Poore market ko hilane wali khabar aate hi yahan dikhega.'); return; }
+  let h = '', last = '';
   M.forEach((f) => {
     if (f.date !== last) { last = f.date; h += `<div class="xday">${esc(dLbl(f.date))}</div>`; }
-    const known = f.dir || f.nifty_chg != null, dn = f.dir ? f.dir === 'DOWN' : (f.nifty_chg || 0) < 0, u = link(f.source_url);
-    const tag = known ? `<span class="xtag ${dn ? 's' : 'b'}">${dn ? SVGI.dn : SVGI.up}${dn ? 'Girawat' : 'Tezi'}</span>` : `<span class="xtag n">Market</span>`;
-    const lv = f.nifty ? `<span class="xm">Nifty <b class="num">${Number(f.nifty).toLocaleString('en-IN', {maximumFractionDigits: 0})}</b>${f.nifty_chg != null ? ` <em class="${dn ? 's' : 'b'}">${f.nifty_chg > 0 ? '+' : ''}${Number(f.nifty_chg).toFixed(2)}%</em>` : ''}</span>` : '';
-    h += `<${u ? `a href="${esc(u)}" target="_blank" rel="noopener"` : 'div'} class="xc xn"><span class="xt num">${esc(f.time || '')}</span><div class="xnb"><p class="xh">${esc(cleanH(f.headline))}</p><div class="xft">${tag}${lv}${u ? `<span class="xact"><span class="xlk">${EXT}</span></span>` : ''}</div></div></${u ? 'a' : 'div'}>`;
+    const dn = f.dir ? f.dir === 'DOWN' : (f.nifty_chg || 0) < 0, u = link(f.source_url);
+    h += `<${u ? `a href="${esc(u)}" target="_blank" rel="noopener"` : 'div'} class="nsig ${dn ? 's' : 'b'}">
+      <span class="nar">${dn ? '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l10 10M17 9v8H9"/></svg>' : '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>'}</span>
+      <div class="nmid"><b>NIFTY ${dn ? 'neeche' : 'upar'}</b><small>${esc(topicOf(f.headline))} · ${esc(f.time || '')}</small></div>
+      <div class="nrt">${f.nifty ? `<b class="num">${Number(f.nifty).toLocaleString('en-IN', {maximumFractionDigits: 0})}</b>` : ''}${f.nifty_chg != null ? `<small class="num">${f.nifty_chg > 0 ? '+' : ''}${Number(f.nifty_chg).toFixed(2)}%</small>` : ''}</div></${u ? 'a' : 'div'}>`;
   });
   el.innerHTML = h;
 }
 function renderWld() {
   const el = $('wldbody'); if (!el) return;
   if (!active()) { el.innerHTML = lockHtml('home'); return; }
-  const W = [...(D.world || [])].sort((a, b) => tsOf(b.date, b.time) - tsOf(a.date, a.time)).slice(0, 60);
-  if (!W.length) { el.innerHTML = emptyX(SVGI.globe, 'Abhi koi badi videshi khabar nahi', 'Jung, tariff, sanctions, tel — subah 6 se raat 11:30 tak.'); return; }
+  const W = [...(D.world || [])].sort((a, b) => tsOf(b.date, b.time) - tsOf(a.date, a.time)).slice(0, 30);
+  if (!W.length) { el.innerHTML = emptyX(SVGI.globe, 'Abhi koi videshi signal nahi', 'Jung, tariff, tel jaisi khabar aate hi shares yahan dikhenge.'); return; }
   let h = '', last = '';
   W.forEach((w) => {
     if (w.date !== last) { last = w.date; h += `<div class="xday">${esc(dLbl(w.date))}</div>`; }
-    const u = link(w.source_url);
-    const fx = (w.effects || []).map((f) => { const up = f.side === 'BUY';
-      return `<div class="xfx"><span class="xtag ${up ? 'b' : 's'}">${up ? SVGI.up : SVGI.dn}${up ? 'Fayda' : 'Nuksaan'}</span><span class="xsec">${esc(f.sector || '')}</span>
-        <div class="xst">${(f.stocks || []).slice(0, 4).map((x) => `<button class="xch" data-csym="${esc(x.s)}"><b>${esc(x.s)}</b>${x.p != null ? `<em class="${x.p >= 0 ? 'b' : 's'}">${x.p > 0 ? '+' : ''}${Number(x.p).toFixed(1)}%</em>` : ''}</button>`).join('')}</div></div>`; }).join('');
-    h += `<article class="xc"><div class="xwh"><span class="xt num">${esc(w.time || '')}</span>${u ? `<a class="xlk" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Puri khabar">${EXT}</a>` : ''}</div>
-      <p class="xh xhb">${esc(cleanH(w.headline))}</p><div class="xfxs">${fx}</div></article>`;
+    const u = link(w.source_url), rows = [];
+    (w.effects || []).forEach((f) => (f.stocks || []).slice(0, 4).forEach((x) => rows.push({s: x.s, p: x.p, up: f.side === 'BUY', sec: (f.sector || '').split(/[(,·]/)[0].trim()})));
+    h += `<section class="hsx"><div class="hsh"><span class="hsi b">${SVGI.globe}</span><div><b>${esc(topicOf(w.headline))}</b><small>${esc(w.time || '')}</small></div>${u ? `<a class="xlk" style="margin-left:auto" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Khabar">${EXT}</a>` : ''}</div>
+      ${rows.slice(0, 8).map((x) => `<div class="hsr"><span class="hav" style="--c:${avC(x.s)}"><b>${esc(x.s.slice(0, 2))}</b>${limg(x.s)}</span><div class="hsn"><b>${esc(x.s)}</b><small>${esc(x.sec)}</small></div>${x.p != null ? `<span class="hpx num ${x.p >= 0 ? 'g' : 'r'}">${x.p > 0 ? '+' : ''}${Number(x.p).toFixed(1)}%</span>` : ''}${sigPill(x.up)}<button class="hcp" data-csym="${esc(x.s)}" aria-label="Copy"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>`).join('')}</section>`;
   });
-  el.innerHTML = h + `<p class="xfoot">Share par tap = naam copy · % = aaj ki chaal</p>`;
+  el.innerHTML = h;
 }
 function bellItems() {
   if (!D) return [];
@@ -2769,6 +2855,7 @@ function openBell() {
 function render() { renderHead(); if (page === 'home') renderHome(); else if (page === 'pre') renderPre(); else if (page === 'news') renderNews(); else if (page === 'rec') renderRec(); else if (page === 'acct') renderAcct(); try { navDots(); bellDot(); } catch (e) {} }
 function go(p) {
   const ft = document.querySelector('.foot'); if (ft) ft.hidden = p !== 'home';
+  if (p === 'pre') p = 'home';
   if (['mkt', 'wld'].includes(p)) { ntab = p; p = 'news'; }
   page = p; ['home', 'pre', 'news', 'rec', 'acct', 'guide'].forEach((x) => { $('p-' + x).hidden = x !== p; });
   if (p === 'pre') { try { localStorage.setItem('m365_seen_pre', String(Date.now())); } catch (e) {} }
