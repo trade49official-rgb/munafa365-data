@@ -689,7 +689,7 @@ main{padding:0 18px 96px}
 .gw .eq{height:70px;margin-top:6px}
 /* nav + sheet */
 .bn{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-.bn .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.bn .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
 .bt{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:60px;justify-content:center;font-size:12px;color:#7a8191;text-align:center}
 .bt svg{width:24px;height:24px}
 .bt[aria-current=page]{color:var(--acc);font-weight:500}
@@ -1863,7 +1863,7 @@ img{-webkit-user-drag:none}
 .nbt{display:grid;gap:2px;min-width:0}.nbt b{font-size:13.5px;color:#101828}.nbt small{font-size:12px;color:#475467;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.nbt em{font-style:normal;font-size:11px;color:#98a2b3}
 
 /* ---- Sathi-style (v119): nav, Pre-open, Market, account rows, Pro sheet, payment ---- */
-#p-pre,#p-news,#sheet .sh-c,.nbl{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#p-pre,#p-news,.nbl{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .nwh{font-size:24px!important;font-weight:700!important;letter-spacing:-.02em;margin:4px 0 10px!important;color:#101828}
 .nsub{margin:0 0 12px!important;color:#667085!important;font-size:13px!important}
 .nseg{display:flex;gap:4px;padding:4px;background:#f2f4f7;border-radius:13px;margin:0 0 14px}
@@ -1878,43 +1878,6 @@ img{-webkit-user-drag:none}
 .pos.gl{background:#eef5fd;color:#1f5fb0}.pos.gl svg{width:13px;height:13px}
 .wf h4 span{font-weight:600;color:#344054;margin-left:4px}.wf h4 svg{flex:none}
 .nbic{color:#344054}.nbic.g{background:#ecfdf3;color:#067647}.nbic.r{background:#fef3f2;color:#b42318}.nbic.o{background:#fffaeb;color:#b54708}.nbic.b{background:#eef5fd;color:#387ed1}
-/* account rows: same tile for every row (Sathi) */
-#p-acct .agrp{border-radius:16px;border:1px solid #eaecf0;background:#fff;overflow:hidden}
-#p-acct .agrp .arow .ai{width:38px!important;height:38px!important;border-radius:11px!important;background:#eef5fd!important;color:#387ed1!important;display:grid!important;place-items:center!important;flex:none}
-#p-acct .agrp .arow .ai.r,#p-acct .agrp .arow .ai.rd{background:#fef3f2!important;color:#b42318!important}
-#p-acct .agrp .arow .at b{font:600 14.5px 'Inter',sans-serif!important;color:#101828}
-#p-acct .agrp .arow .at small{font:400 12.5px 'Inter',sans-serif!important;color:#667085!important}
-#p-acct .agrp .arow .ar{color:#98a2b3}
-#p-acct .feb{font:600 12px 'Inter',sans-serif;color:#667085;letter-spacing:.05em}
-#p-acct .fbtn{border-radius:999px!important;background:linear-gradient(135deg,#2a6fc4,#387ed1)!important;color:#fff!important;border:0!important;box-shadow:0 8px 18px -8px rgba(31,95,176,.45)!important}
-/* Pro sheet */
-.sw{position:relative;overflow:hidden;display:grid;gap:4px;padding:18px;border-radius:20px;background:linear-gradient(135deg,#1f5fb0,#387ed1 60%,#6a5ce0);color:#fff;box-shadow:0 14px 28px -16px rgba(31,95,176,.85);animation:swin .35s cubic-bezier(.2,.8,.2,1)}
-.sw::after{content:'';position:absolute;right:-50px;top:-50px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 70%)}
-.sw.off{background:linear-gradient(135deg,#101828,#344054 70%,#475467)}
-@keyframes swin{from{transform:translateY(10px);opacity:0}}
-.swt{display:flex;align-items:center;justify-content:space-between}
-.swb{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;background:rgba(255,255,255,.16);font:600 11.5px 'Inter',sans-serif}.swb i{width:7px;height:7px;border-radius:50%;background:#32d583;box-shadow:0 0 0 3px rgba(50,213,131,.25)}
-.sw.off .swb i{background:#fdb022;box-shadow:0 0 0 3px rgba(253,176,34,.25)}
-.swl{font:500 14px 'Inter',sans-serif;opacity:.95}.swl b{font-weight:800}
-.swd{display:flex;align-items:baseline;gap:8px;margin-top:10px}.swd b{font:800 38px 'Inter',sans-serif;letter-spacing:-.02em}.swd span{font-size:13px;opacity:.85}
-.swbar{height:6px;border-radius:6px;background:rgba(255,255,255,.22);overflow:hidden;margin-top:6px}.swbar i{display:block;height:100%;border-radius:6px;background:#fff}
-.swf{display:flex;justify-content:space-between;font-size:12px;opacity:.9;margin-top:8px}.swf b{font-weight:700}
-.swh{margin:18px 2px 8px;font:600 12px 'Inter',sans-serif;color:#667085;text-transform:uppercase;letter-spacing:.05em}
-.swi{display:grid;border:1px solid #eaecf0;border-radius:16px;overflow:hidden;background:#fff}
-.swi>div{display:flex;align-items:center;gap:11px;padding:12px 13px;font:500 13.5px/1.4 'Inter',sans-serif;color:#344054}.swi>div+div{border-top:1px solid #f2f4f7}
-.swi span{width:28px;height:28px;border-radius:9px;background:#ecfdf3;color:#067647;display:grid;place-items:center;flex:none}
-.swc{display:flex;align-items:center;justify-content:center;width:100%;height:50px;margin-top:18px;border:0;border-radius:999px;background:linear-gradient(135deg,#2a6fc4,#387ed1);color:#fff;font:700 15px 'Inter',sans-serif;box-shadow:0 10px 20px -10px rgba(31,95,176,.5);transition:transform .15s}
-.swc:active,.topup:active,.paynow:active{transform:scale(.97)}
-/* payment page */
-.pyh{border-radius:18px!important;background:linear-gradient(120deg,#eff8ff 0%,#f4f3ff 55%,#fdf2fa 100%)!important;border:1px solid #e0eaff!important;padding:16px!important}
-.pyh b.num{color:#1f5fb0!important;font-weight:800!important}
-.topup[data-buy],.topup[data-utr],.topup[data-save],.topup[data-edit],.paynow{border-radius:999px!important;background:linear-gradient(135deg,#2a6fc4,#387ed1)!important;color:#fff!important;border:0!important;box-shadow:0 8px 18px -8px rgba(31,95,176,.45)!important;font-weight:700!important;min-height:48px;transition:transform .15s}
-.qrb2{border-radius:18px!important;border:1px solid #eaecf0!important;box-shadow:0 1px 2px rgba(16,24,40,.04)}
-.stp>span{border-radius:50%!important;background:#eef5fd!important;color:#387ed1!important}
-.uapps button{border-radius:14px!important;border:1px solid #eaecf0!important;background:#fff!important}
-.fld input,#sheet .fld input{border-radius:12px!important;border:1px solid #d0d5dd!important;min-height:46px}
-.fld input:focus{border-color:#387ed1!important;box-shadow:0 0 0 3px rgba(56,126,209,.13)!important;outline:0}
-#sheet .sh-c{border-radius:22px 22px 0 0!important;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
 
 /* ---- clean cards v119 ---- */
 #p-pre,#p-news{padding-top:6px}
@@ -1953,80 +1916,6 @@ img{-webkit-user-drag:none}
 .xemp span{width:44px;height:44px;border-radius:12px;background:#f2f4f7;color:#667085;display:grid;place-items:center}.xemp b{font-size:14.5px;color:#101828}.xemp small{font-size:12.5px;color:#667085;line-height:1.5}
 .xfoot{margin:14px 2px 0;text-align:center;font:400 11.5px 'Inter',sans-serif;color:#98a2b3}
 
-/* ---- profile v119 (Sathi) ---- */
-#p-acct{font-family:'Inter',system-ui,sans-serif}
-.sp1{display:flex;align-items:center;gap:14px;padding:16px;background:#fff;border:1px solid #eaecf0;border-radius:18px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
-.sav{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;flex:none;background:#eef5fd;color:#1f5fb0;font:700 18px 'Inter',sans-serif}
-.sav.on{box-shadow:0 0 0 2px #fff,0 0 0 4px #387ed1}
-.spnm{flex:1;min-width:0;display:grid;gap:2px}.spnm b{display:flex;align-items:center;gap:5px;font:700 17px 'Inter',sans-serif;color:#101828}.spnm small{font:400 13px 'Inter',sans-serif;color:#667085}
-.spnm .spid{font-size:11.5px;color:#98a2b3}
-.spe{width:38px;height:38px;border-radius:11px;border:1px solid #eaecf0;background:#fff;color:#344054;display:grid;place-items:center}
-.sw2{margin-top:12px}
-.swv{position:relative;z-index:1;margin-top:14px;display:flex;align-items:center;justify-content:center;width:100%;height:44px;border:0;border-radius:999px;background:#fff;color:#1f5fb0;font:700 14px 'Inter',sans-serif;box-shadow:0 4px 12px -4px rgba(16,24,40,.25);transition:transform .15s}
-.swv:active{transform:scale(.97)}
-.sw.off .swv{color:#101828}
-.swp{margin:8px 0 0;font-size:12px;opacity:.85}
-#p-acct .alc{margin-top:12px;border-radius:16px}
-#p-acct .feb{margin:24px 4px 8px!important}
-#p-acct .agrp .arow{padding:13px 14px!important;gap:13px!important}
-#p-acct .agrp .arow+.arow{border-top:1px solid #f2f4f7}
-#p-acct .ver{color:#98a2b3;font-size:11.5px}
-/* help / how sheets */
-#sheet .hw{display:grid;gap:0;margin-top:14px;border:1px solid #eaecf0;border-radius:16px;overflow:hidden;background:#fff}
-#sheet .hws{display:flex;gap:12px;padding:14px;align-items:flex-start}#sheet .hws+.hws{border-top:1px solid #f2f4f7}
-#sheet .hws .di{width:38px;height:38px;border-radius:11px;background:#eef5fd!important;color:#387ed1!important;display:grid;place-items:center;flex:none}
-#sheet .hws small{font:600 11px 'Inter',sans-serif;color:#387ed1;text-transform:uppercase;letter-spacing:.05em}
-#sheet .hws b{display:block;font:600 14.5px 'Inter',sans-serif;color:#101828;margin-top:1px}#sheet .hws p{margin:3px 0 0;font:400 13px/1.5 'Inter',sans-serif;color:#667085}
-#sheet .dcard{border:1px solid #eaecf0!important;border-radius:16px!important;background:#fff!important;overflow:hidden}
-#sheet .drow{padding:13px 14px!important}#sheet .drow+.drow{border-top:1px solid #f2f4f7}
-#sheet .drow .di{width:38px;height:38px;border-radius:11px;background:#eef5fd!important;color:#387ed1!important}
-#sheet .dt3 small{font:400 12px 'Inter',sans-serif;color:#667085}#sheet .dt3 b{font:600 14.5px 'Inter',sans-serif;color:#101828}
-#sheet details,#sheet .faq{border-color:#eaecf0!important;border-radius:14px!important}
-#sheet .note{color:#98a2b3!important;font-size:12px!important}
-
-#sheet .ssh{display:flex;align-items:center;gap:12px;font-family:'Inter',sans-serif}
-#sheet .ssh .s6i{width:46px;height:46px;border-radius:14px;background:#eef5fd!important;color:#387ed1!important;display:grid;place-items:center}
-#sheet .ssh b{font:700 18px 'Inter',sans-serif;color:#101828}#sheet .ssh small{font:400 13px 'Inter',sans-serif;color:#667085}
-#sheet .hpw{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:48px;margin-top:16px;border:0;border-radius:999px;background:linear-gradient(135deg,#2a6fc4,#387ed1)!important;color:#fff!important;font:700 14.5px 'Inter',sans-serif;box-shadow:0 8px 18px -8px rgba(31,95,176,.45)}
-#sheet .hpn{display:flex;align-items:center;gap:10px;margin-top:10px;padding:12px 14px;border:1px solid #eaecf0;border-radius:14px;background:#fff;font-family:'Inter',sans-serif}
-#sheet .hpn span{flex:1;white-space:nowrap;font-size:12.5px;color:#667085}#sheet .hpn b{font-size:14px;color:#101828}
-#sheet .hpn button{height:30px;padding:0 12px;border-radius:8px;border:1px solid #d0d5dd;background:#fff;color:#387ed1;font:600 12.5px 'Inter',sans-serif}
-#sheet .s6l{margin:20px 2px 8px;font:600 12px 'Inter',sans-serif;color:#667085;text-transform:uppercase;letter-spacing:.05em}
-#sheet .faq{border:1px solid #eaecf0;background:#fff;overflow:hidden}
-#sheet .faq details{border:0!important;border-radius:0!important;padding:0 14px}#sheet .faq details+details{border-top:1px solid #f2f4f7!important}
-#sheet .faq summary{padding:14px 0;font:600 14px 'Inter',sans-serif;color:#101828;list-style:none;display:flex;justify-content:space-between;gap:10px;cursor:pointer}
-#sheet .faq summary::-webkit-details-marker{display:none}
-#sheet .faq summary::after{content:'';width:8px;height:8px;border-right:2px solid #98a2b3;border-bottom:2px solid #98a2b3;transform:rotate(45deg);margin-top:3px;flex:none;transition:transform .2s}
-#sheet .faq details[open] summary::after{transform:rotate(225deg);margin-top:7px}
-#sheet .faq details p{margin:0 0 14px;font:400 13px/1.55 'Inter',sans-serif;color:#667085}
-
-/* ---- profile = Sathi "me" page ---- */
-#p-acct .mec{display:grid;justify-items:center;text-align:center;padding:22px 16px 16px;border:1px solid #eaecf0;border-radius:22px;background:#fff;box-shadow:0 16px 32px -26px rgba(16,24,40,.4)}
-.meph{width:104px;height:104px;border-radius:50%;padding:5px;background:conic-gradient(#2f6fc4 var(--p),#e4e7ec 0);display:grid;box-sizing:border-box}
-.meph b{display:grid;place-items:center;border-radius:50%;border:3px solid #fff;background:#eef5fd;color:#1f5fb0;font:800 32px 'Inter',sans-serif}
-#p-acct .mec h2{display:flex;align-items:center;gap:6px;margin:12px 0 2px;font:700 21px 'Inter',sans-serif;color:#101828}
-#p-acct .mec>small{display:flex;align-items:center;gap:5px;color:#667085;font:400 13px 'Inter',sans-serif}
-.mest{margin-top:8px;font:400 12px 'Inter',sans-serif;color:#667085}.mest b{color:#2f6fc4;font-weight:600}
-.mebt{display:flex;gap:10px;margin-top:14px;width:100%}
-.mebt button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:42px;border:1px solid #d0d5dd;border-radius:12px;background:#fff;font:600 13.5px 'Inter',sans-serif;color:#101828}
-.mebt button:first-child{background:#2f6fc4;border-color:#2f6fc4;color:#fff}
-.meplus{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;padding:13px 14px;border:1px solid #bfd6fb;border-radius:18px;background:linear-gradient(135deg,#eff6ff,#dbeafe);text-align:left;font-family:'Inter',sans-serif}
-.meplus>span{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#4f8fe6,#2f6fc4);color:#fff;flex:none}
-.meplus div{flex:1;min-width:0}.meplus b{display:block;font-size:14.5px;color:#1a4f94}.meplus small{font-size:12px;color:#1f5fb0}.meplus em{font-style:normal;font-size:12.5px;font-weight:700;color:#1f5fb0;flex:none}
-.mewal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
-.mewal button{display:grid;justify-items:center;gap:3px;padding:14px 4px 11px;border:1px solid #eaecf0;border-radius:18px;background:#fff;font-family:'Inter',sans-serif}
-.mewal span{position:relative;overflow:hidden;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:#fff;margin-bottom:4px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 8px 18px -8px rgba(16,24,40,.5)}
-.mewal span::after{content:'';position:absolute;inset:0 0 50% 0;background:linear-gradient(180deg,rgba(255,255,255,.35),transparent)}
-.mewal span svg{position:relative;z-index:1}
-.mewal .w1{background:linear-gradient(145deg,#6ea8f5,#1f5fb0)}.mewal .w2{background:linear-gradient(145deg,#6cc6ff,#1a7dff)}.mewal .w3{background:linear-gradient(145deg,#5fd9a8,#12a56f)}
-.mewal b{font:800 17px 'Inter',sans-serif;color:#101828}.mewal small{font:500 11.5px 'Inter',sans-serif;color:#667085}
-/* plan sheet: light Sathi card instead of dark blue */
-#sheet .sw{background:linear-gradient(135deg,#eff6ff,#dbeafe);color:#1a4f94;border:1px solid #bfd6fb;box-shadow:0 16px 32px -26px rgba(16,24,40,.4)}
-#sheet .sw::after{background:radial-gradient(circle,rgba(47,111,196,.12),transparent 70%)}
-#sheet .sw .swb{background:#fff;color:#067647}#sheet .sw .swd b{color:#101828}#sheet .sw .swd span,#sheet .sw .swf{color:#1f5fb0;opacity:1}
-#sheet .sw .swbar{background:#c7dbf7}#sheet .sw .swbar i{background:linear-gradient(90deg,#4f8fe6,#2f6fc4)}
-#sheet .sw.off{background:linear-gradient(135deg,#f9fafb,#eef2f6);color:#344054;border-color:#e4e7ec}
-
 /* ---- home signal lists ---- */
 .hsx{margin:0 0 12px;padding:4px 0;border:1px solid #eaeef4;border-radius:14px;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.04);animation:xin .3s ease-out both;font-family:'Inter',system-ui,sans-serif}
 .hsh{display:flex;align-items:center;gap:10px;padding:10px 12px 8px}.hsh b{display:block;font-size:14px;color:#101828}.hsh small{font-size:11.5px;color:#98a2b3}
@@ -2044,22 +1933,33 @@ html{scroll-behavior:smooth}
 .ac:active,.mewal button:active,.meplus:active,.hsr:active{transform:scale(.985)}
 .pg{animation:pgin .25s ease-out}@keyframes pgin{from{opacity:.4;transform:translateY(4px)}}
 
-/* calmer home: slim live strip instead of big scanning banner */
-.sc3.tsc .tsm,.sc3.tsc .scq,.sc3.tsc .sc3t,.sc3.tsc .tsg{display:none!important}
-.sc3.tsc{padding:10px 12px!important;min-height:0!important;border-radius:14px!important}
-.sc3.tsc .sc3h{gap:10px!important;align-items:center!important}
-.sc3.tsc .rdr{width:30px!important;height:30px!important;transform:none!important}
-.sc3.tsc .sc3h b{font-size:14px!important;line-height:1.2!important}.sc3.tsc .sc3h b em{font-size:14px!important}
-.sc3.tsc .tssc{font-size:10px!important}
-#feed .ac{margin-bottom:12px!important}
-.hsr{padding:10px 12px}
+
+.pre1{display:block;width:100%;text-align:left}
+.lvbar.prb{background:linear-gradient(90deg,#fff7e8,#fffdf8)!important;color:#b45309!important}
+.lvbar.prb>span:first-child{display:inline-flex;align-items:center;gap:5px;color:#b45309!important;font-weight:700}
+.lvbar.prb>span:first-child svg{width:14px;height:14px}
+.ac .dt2{text-decoration:none}
+
+.tpi{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none}
+.nmid small .tpi{display:inline-grid;width:18px;height:18px;border-radius:5px;vertical-align:-4px;margin-right:5px}.nmid small .tpi svg{width:12px;height:12px}
+.wpk{margin-bottom:10px;border:1px solid #eaeef4;border-radius:14px;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.04);animation:xin .3s ease-out both;font-family:'Inter',sans-serif;overflow:hidden}
+.wph{display:flex;align-items:center;gap:11px;padding:12px 12px 10px}.wph>div{flex:1;min-width:0}.wph b{display:block;font-size:14.5px;color:#101828}.wph small{font-size:11.5px;color:#98a2b3}
+.wpr{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid #f2f4f7;background:#fcfcfd}
 
 .nsig{display:flex;align-items:center;gap:12px;padding:14px;margin-bottom:10px;border:1px solid #eaeef4;border-radius:14px;background:#fff;text-decoration:none;color:inherit;font-family:'Inter',sans-serif;box-shadow:0 1px 2px rgba(16,24,40,.04);animation:xin .3s ease-out both}
 .nar{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}
 .nsig.b .nar{background:#e8f7ef;color:#0a8a4a}.nsig.s .nar{background:#fdecec;color:#c8322d}
-.nmid{flex:1;min-width:0;display:grid;gap:2px}.nmid b{font:800 16px 'Inter',sans-serif;letter-spacing:.2px}.nsig.b .nmid b{color:#0a8a4a}.nsig.s .nmid b{color:#c8322d}
+.nmid{flex:1;min-width:0;display:grid;gap:3px}.nmid b{font:800 16px 'Inter',sans-serif;letter-spacing:.2px}.nsig.b .nmid b{color:#0a8a4a}.nsig.s .nmid b{color:#c8322d}
 .nmid small{font:500 12px 'Inter',sans-serif;color:#98a2b3}
 .nrt{display:grid;justify-items:end;gap:2px}.nrt b{font:700 14px 'Inter',sans-serif;color:#101828}.nrt small{font:600 12px 'Inter',sans-serif;color:#667085}
+/* profile: Zerodha Kite feel — flat, clean, thin lines */
+#p-acct .pc3,#p-acct .fcard,#p-acct .agrp,#p-acct .alc{box-shadow:none!important;border:1px solid #eeeeee!important}
+#p-acct .agrp .arow+.arow{border-top:1px solid #f2f2f2}
+#p-acct .fbtn{border-color:#387ed1!important;color:#387ed1!important}
+
+.lvbar.wdb{background:linear-gradient(90deg,#eef5fd,#fbfdff)!important}.lvbar.wdb>span:first-child{display:inline-flex;align-items:center;gap:5px;color:#1f5fb0!important;font-weight:700}
+.lvbar.nfb{background:linear-gradient(90deg,#f4f3ff,#fdfcff)!important}.lvbar.nfb>span:first-child{display:inline-flex;align-items:center;gap:5px;color:#5925dc!important;font-weight:700}
+.lvbar.wdb svg,.lvbar.nfb svg{width:14px;height:14px}
 </style>
 <header class="hd"><div class="wrap"><div class="hd1">
   <div class="brand"><span class="av"><svg width="27" height="27" viewBox="0 0 512 512" aria-hidden="true"><path d="M112 392V170l60-20 84 120 96-152 58-18v292h-60V232l-94 140-84-120v140z" fill="#00a86b"/><path d="M352 118l58-18v60z" fill="#007a52"/></svg></span><span class="bn1">Munafa<em>365</em></span></div>
@@ -2087,7 +1987,6 @@ html{scroll-behavior:smooth}
     </div>
     <div id="topscan"></div>
     <div class="sec"><h2>Alerts</h2><div class="lt" id="lt"><button data-lt="live" aria-pressed="true"><i></i>Today</button><button data-lt="30" aria-pressed="false">Last 30 days</button></div></div>
-    <div id="xtra"></div>
     <div id="emp"></div>
     <div id="feed"></div>
   </section>
@@ -2118,6 +2017,7 @@ html{scroll-behavior:smooth}
 <div id="sheet" hidden><div class="sh-bg" data-close></div><div class="sh-c" role="dialog" aria-modal="true" aria-label="Details"><div class="grab"></div><button class="xb" data-close aria-label="Close">✕</button><div id="sb"></div></div></div>
 <nav class="bn" aria-label="Main"><div class="wrap">
   <button class="bt" data-p="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
+  <button class="bt" data-p="pre"><span class="btw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18a5 5 0 0 0-10 0"/><path d="M12 9V2M8 6l4-4 4 4"/><path d="M4.2 10.2l1.4 1.4M1 18h2M21 18h2M18.4 11.6l1.4-1.4M23 22H1"/></svg><i class="bdot" id="dot-pre" hidden></i></span>Pre-open</button>
   <button class="bt" data-p="news"><span class="btw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v3M7 14v4M17 6v3M17 17v4"/><rect x="5" y="6" width="4" height="8" rx="1"/><rect x="15" y="9" width="4" height="8" rx="1"/></svg><i class="bdot" id="dot-news" hidden></i></span>Market</button>
   <button class="bt" data-p="rec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>Record</button>
   <button class="bt" data-p="acct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Account</button>
@@ -2259,7 +2159,6 @@ function renderHome() {
   document.querySelectorAll('#lt button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lt === view));
   requestAnimationFrame(() => { const lt = $('lt'), a = lt && lt.querySelector('[aria-pressed=true]'); if (a) { lt.style.setProperty('--lx', a.offsetLeft + 'px'); lt.style.setProperty('--lw', a.offsetWidth + 'px'); } });
   $('seg').style.display = $('lt').style.display = active() ? '' : 'none';
-  try { homeExtra(); } catch (e) {}
   if (!active()) { $('emp').innerHTML = ''; $('feed').innerHTML = lockHtml('home'); return; }
   const L = filtered();
   if (view === 'live') {
@@ -2534,20 +2433,33 @@ function renderAcct() {
   const mask = p.phone ? '+91 ' + p.phone.slice(0, 2) + 'XXX XX' + p.phone.slice(-3) : 'Add mobile number';
   const row = (k, t, d, attr, right, c) => `<button class="arow" ${attr}><span class="ai ${c || ''}">${ic(k)}</span><span class="at"><b>${t}</b><small>${d}</small></span>${right || '<span class="ar">›</span>'}</button>`;
   $('acctbody').innerHTML = `
-    <h1 class="t nwh">Profile</h1>
-    <div class="mec">
-      <div class="meph" style="--p:${on ? Math.round(Math.min(100, dl / tot * 100)) : 0}%"><b>${esc(ini)}</b></div>
-      <h2>${esc(p.name || 'Your name')}${on ? '<svg width="19" height="19" viewBox="0 0 24 24"><path fill="#2f6fc4" d="M12 1l2.6 2.2 3.4-.4 1 3.3 3 1.7-1.3 3.2 1.3 3.2-3 1.7-1 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-1-3.3-3-1.7L3.3 13 2 9.8l3-1.7 1-3.3 3.4.4z"/><path d="M7.5 12.2l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>' : ''}</h2>
-      <small>${ic('phone', 14)}${esc(mask)}</small>
-      <div class="mest">ID <b>${esc(memberId(p.phone))}</b> · Member since <b>${new Date(since).toLocaleDateString('en-IN', {month: 'short', year: 'numeric'})}</b></div>
-      <div class="mebt"><button data-edit="1">${ic('pen', 16)}Edit profile</button><button data-help="1">${ic('chat', 16)}Help</button></div>
+    <div class="ahd"><h1>Profile</h1><button class="ab" data-go="home" aria-label="Alerts">${ic('bell', 22)}</button></div>
+    <div class="pc3">
+      <i class="rays"></i>
+      <div class="pc3t"><span class="brand2"><span class="bm">M</span>Munafa<span class="bdg">365</span></span><span class="st3 ${on ? 'on' : pend ? 'pd' : ''}"><i></i>${on ? 'Pro member' : pend ? 'Under review' : 'Free user'}</span></div>
+      <div class="pc3m"><span class="av3 ${on ? 'on' : ''}"><b>${esc(ini)}</b></span>
+        <div class="nm3"><div class="n3">${esc(p.name || 'Your name')}${on ? '<svg class="vt" width="20" height="20" viewBox="0 0 24 24"><path fill="#387ed1" d="M12 1l2.6 2.2 3.4-.4 1 3.3 3 1.7-1.3 3.2 1.3 3.2-3 1.7-1 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-1-3.3-3-1.7L3.3 13 2 9.8l3-1.7 1-3.3 3.4.4z"/><path d="M7.5 12.2l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>' : ''}</div><small>${esc(mask)}</small></div>
+        <button class="pen" data-edit="1" aria-label="Edit profile">${ic('pen', 18)}</button></div>
+      <div class="pc3s"><div><span>Member ID</span><b class="num">${esc(memberId(p.phone))}</b></div><div><span>Member since</span><b>${new Date(since).toLocaleDateString('en-IN', {month: 'short', year: 'numeric'})}</b></div><div><span>Plan</span><b class="${on ? 'up' : ''}">${on ? 'Pro' : 'Free'}</b></div></div>
     </div>
-    <button class="meplus" data-${on ? 'sub' : 'buy'}="1"><span>${ic(on ? 'shield' : 'bolt', 22)}</span><div><b>${on ? 'Munafa Pro · Active' : pend ? 'Payment under review' : 'Get Munafa Pro'}</b><small>${on ? 'Valid till ' + fmtD(pl.until) : '₹' + priceNow().toLocaleString('en-IN') + ' / month · UPI'}</small></div><em>${on ? 'View plan' : pend ? 'View' : 'Upgrade'} ›</em></button>
-    <div class="mewal">
-      <button data-sub="1"><span class="w1">${ic('cal', 22)}</span><b class="num">${on ? dl : 0}</b><small>Days left</small></button>
-      <button data-go="home"><span class="w2">${ic('bolt', 22)}</span><b class="num">${(sigs() || []).filter((c) => c.date === istDate(Date.now())).length}</b><small>Alerts today</small></button>
-      <button data-go="rec"><span class="w3">${ic('chart', 22)}</span><b class="num">${(() => { const R = (sigs() || []).filter(res); return R.length ? Math.round(R.filter((c) => c.net_pct > 0).length / R.length * 100) + '%' : '—'; })()}</b><small>Win rate</small></button>
-    </div>
+
+    ${on ? `<div class="fcard fplan"><div class="ftop"><div><span class="fpill"><i></i>Active</span><b class="fpt">Munafa <em>Pro</em></b></div><span class="fprice num">₹${priceNow().toLocaleString('en-IN')}<small>/month</small></span></div>
+        <div class="fbar"><i style="width:${Math.min(100, dl / tot * 100)}%"></i></div>
+        <h3 class="fh3">Plan Metrics</h3>
+        <div class="fm"><span>${ic('cal', 15)}Valid till</span><b class="blu">${fmtD(pl.until)}</b></div>
+        <div class="fm"><span>${ic('clock', 15)}Days left</span><b class="blu">${dl} of ${tot}</b></div>
+        <div class="fm"><span>${ic('bolt', 15)}Alerts</span><b class="blu">NSE + BSE · Live</b></div>
+        <div class="fm"><span>${ic('card', 15)}Payment</span><b class="blu">UPI · No auto-debit</b></div>
+        <button class="fbtn" data-sub="1">View plan</button></div>`
+      : `<div class="fcard fplan"><div class="ftop"><div><span class="fpill off"><i></i>${pend ? 'Under review' : 'Not active'}</span><b class="fpt">Munafa <em>Pro</em></b></div><span class="fprice num">₹${priceNow().toLocaleString('en-IN')}<small>/month</small></span></div>
+        <h3 class="fh3">What you get</h3>
+        <div class="fm"><span>${ic('bolt', 15)}Live news alerts</span><b class="blu">20 sec</b></div>
+        <div class="fm"><span>${ic('chart', 15)}Top quarterly results</span><b class="blu">Daily</b></div>
+        <div class="fm"><span>${ic('eye', 15)}Chart & levels</span><b class="blu">Every alert</b></div>
+        <div class="fm"><span>${ic('cal', 15)}Access</span><b class="blu">30 days</b></div>
+        ${pend ? `<p class="s6p">UTR ${esc(pend.utr)} · your plan unlocks once approved.</p>` : ''}
+        <button class="fbtn" data-buy="1">${pend ? 'View payment' : 'Get Munafa Pro'}</button></div>`}
+    <div class="ftrio"><div><b>20s</b><span>Alert speed</span></div><div><b>NSE+BSE</b><span>Every filing</span></div><div><b>Chat</b><span>WhatsApp help</span></div></div>
 
     ${alertCard()}
     <div class="feb" style="margin-top:22px">Your account</div>
@@ -2565,7 +2477,7 @@ function renderAcct() {
     <div class="agrp" style="margin-top:14px">
     ${row('out', 'Log out', 'Remove your details from this phone', 'data-lo="1"', '', 'r')}
     </div>
-    <p class="ver">Munafa365 · v120</p>`;
+    <p class="ver">Munafa365 · v123</p>`;
 }
 
 function openPage(h, back) {
@@ -2609,15 +2521,14 @@ function openSub() {
   const pl = plan(), on = active(), dl = daysLeft(), pend = ls.get('m365_pending', null);
   const tot = on ? Math.max(dl, Math.round((pl.until - (pl.start || Date.now())) / 864e5) || PLAN_DAYS) : PLAN_DAYS;
   const feats = ['Live alerts from NSE and BSE, every 20 seconds', 'Only top quarterly results', 'Chart and price levels for every alert', 'Full history of every win and loss'];
-  const pct = on ? Math.min(100, dl / tot * 100) : 0;
-  openSheetHtml(`<div class="sw ${on ? '' : 'off'}"><div class="swt"><span class="swb"><i></i>${on ? 'Active' : pend ? 'Under review' : 'Not active'}</span><span class="swl">Munafa <b>Pro</b></span></div>
-      ${on ? `<div class="swd"><b class="num">${dl}</b><span>days left</span></div><div class="swbar"><i style="width:${pct}%"></i></div><div class="swf"><span>Valid till <b>${fmtD(pl.until)}</b></span><span>${dl} of ${tot} days</span></div>`
-           : `<div class="swd"><b class="num">₹${priceNow().toLocaleString('en-IN')}</b><span>/ month</span></div><div class="swf"><span>${firstTime() ? 'First month offer' : '30 days access'}</span><span>${firstTime() ? 'then ₹' + PRICE2.toLocaleString('en-IN') + '/mo' : 'UPI · no auto-debit'}</span></div>`}</div>
+  openSheetHtml(`<div class="ssh"><span class="s6i ${on ? 'on' : ''}">${ic('shield', 22)}</span><div><b>Munafa Pro</b><small class="${on ? 'up' : ''}">${on ? 'Active' : pend ? 'Payment under review' : 'Not active'}</small></div></div>
+    ${on ? `<div class="s6g num"><div><span>Valid till</span><b>${fmtD(pl.until)}</b></div><div><span>Days left</span><b>${dl} <small>of ${tot}</small></b></div></div><div class="p4bar" style="margin-top:12px"><i style="width:${Math.min(100, dl / tot * 100)}%"></i></div>`
+         : `<div class="s6g num"><div><span>Price</span><b>₹${priceNow().toLocaleString('en-IN')} <small>/ month</small></b></div><div><span>Access</span><b>30 days</b></div></div>`}
     ${pend && !on ? `<p class="s6p">UTR ${esc(pend.utr)} · your plan unlocks here once approved.</p>` : ''}
-    <div class="swh">Included</div>
-    <div class="swi">${feats.map((f) => `<div><span>${ic('check', 15)}</span>${f}</div>`).join('')}</div>
-    <button class="swc" data-buy="1">${on ? 'Extend 30 days · ₹' + priceNow().toLocaleString('en-IN') : pend ? 'View payment' : 'Get Pro · ₹' + priceNow().toLocaleString('en-IN')}</button>
-    <p class="note" style="text-align:center">${priceNote()}</p>`);
+    <div class="s6l">Included</div>
+    <ul class="s6f">${feats.map((f) => `<li>${ic('check', 15)}${f}</li>`).join('')}</ul>
+    <button class="topup" style="width:100%;margin-top:18px" data-buy="1">${on ? 'Extend 30 days · ₹' + priceNow().toLocaleString('en-IN') : pend ? 'View payment' : 'Get Pro · ₹' + priceNow().toLocaleString('en-IN')}</button>
+    <p class="note" style="text-align:center">UPI payment · no auto-debit</p>`);
 }
 function openPd() {
   const p = prof(); let since = ls.get('m365_since', Date.now());
@@ -2755,10 +2666,11 @@ function newsNew(k) { if (!D) return false; const sa = seenAt(k);
   if (k === 'pre') return (D.preopen || []).some((x) => tsOf(x.news_date, x.news_time) > sa);
   if (k === 'mkt') return (D.feed || []).some((f) => f.symbol === 'NIFTY' && tsOf(f.date, f.time) > sa);
   return (D.world || []).some((w) => tsOf(w.date, w.time) > sa); }
-function navDots() { if (!D) return; const d = $('dot-news'); if (d) d.hidden = page === 'news' || !['mkt', 'wld'].some(newsNew);  }
+function navDots() { if (!D) return; const d = $('dot-news'); if (d) d.hidden = page === 'news' || !['mkt', 'wld'].some(newsNew); const q = $('dot-pre'); if (q) q.hidden = page === 'pre' || !newsNew('pre');  }
 
 const SVGI = {
-  sun: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2M4.9 6.9l1.4 1.4M19.1 6.9l-1.4 1.4M3 15h18M7 15a5 5 0 0 1 10 0M5 19h14"/></svg>',
+  sun: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18a5 5 0 0 0-10 0"/><path d="M12 9V2M8 6l4-4 4 4"/><path d="M4.2 10.2l1.4 1.4M1 18h2M21 18h2M18.4 11.6l1.4-1.4M23 22H1"/></svg>',
+  sunOld: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2M4.9 6.9l1.4 1.4M19.1 6.9l-1.4 1.4M3 15h18M7 15a5 5 0 0 1 10 0M5 19h14"/></svg>',
   chart: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></svg>',
   globe: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>',
   bolt: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>',
@@ -2783,55 +2695,80 @@ function renderPre() {
   const el = $('prebody'); if (!el) return;
   if (!active()) { el.innerHTML = lockHtml('home'); return; }
   const P = [...(D.preopen || [])].sort((a, b) => tsOf(b.news_date, b.news_time) - tsOf(a.news_date, a.news_time));
-  let h = `<p class="xsub">Market band hone ke baad aayi khabar · pre-open 9:00–9:08</p>`;
-  if (!P.length) { el.innerHTML = h + emptyX(SVGI.sun, 'Abhi koi pre-open alert nahi', 'Shaam 3:30 se raat 11:30 aur subah 6–9 baje tak khabar dekhi jaati hai.'); return; }
+  let h = `<p class="xsub">Market band hone ke baad aayi khabar · kal subah 9:15 par</p>`;
+  if (!P.length) { el.innerHTML = h + emptyX(SVGI.sun, 'Abhi koi pre-open share nahi', 'Shaam 3:30 se raat 11:30 aur subah 6 se 9 baje tak khabar dekhi jaati hai.'); return; }
   let last = '';
-  P.forEach((x) => {
+  P.forEach((x, i) => {
     if (x.news_date !== last) { last = x.news_date; h += `<div class="xday">${esc(dLbl(x.news_date))}</div>`; }
-    const sell = x.call === 'SELL', u = link(x.source_url), w = (x.why || [])[0];
-    h += `<article class="xc">
-      <div class="xr1">${av(x.symbol)}<div class="xid"><b>${esc(x.symbol)}</b><small>${esc((x.name || '').replace(/[-\s]*\$$/, '').replace(/ (Ltd|Limited)\.?$/i, ''))}</small></div>
-        <span class="xside ${sell ? 's' : 'b'}">${sell ? 'SELL' : 'BUY'}</span></div>
-      <p class="xh">${esc(cleanH(x.headline))}</p>
-      ${w ? `<p class="xw">${esc(w)}</p>` : ''}
-      <div class="xft"><span class="xm">Close <b class="num">₹${px(x.close)}</b></span>${sbars(+x.strength || 0)}<span class="xm">${esc(x.news_time || '')}</span>
-        <span class="xact">${CPY(x.symbol)}${u ? `<a class="xlk" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Filing">${EXT}</a>` : ''}</span></div>
-    </article>`;
+    const sell = x.call === 'SELL', col = colOf(x.symbol), vs = Number(x.strength) >= 5, scol = sell ? '#df514c' : '#1e9e4f', u = link(x.source_url);
+    const tm = x.news_time || '';
+    h += `<div class="ac pre1" style="animation-delay:${Math.min(i, 8) * 50}ms">
+    <div class="lvbar prb"><span>${SVGI.sun}PRE-OPEN</span><span class="lva">${ic('clock', 12)}<b class="ntm"><small class="ntl">News</small> ${esc(tm)}</b></span></div>
+    <div class="ah"><span class="ahl"><span class="aht">${esc(cat({headline: x.headline, category: ''}) || 'Company news')} · NSE</span><span class="cpy" role="button" aria-label="Copy ${esc(x.symbol)}" data-csym="${esc(x.symbol)}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><span class="cpt">Copy</span></span></span>${u ? `<a class="dt2" href="${esc(u)}" target="_blank" rel="noopener">News<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a>` : ''}</div>
+    <div class="am">
+      <div class="sd l"><small>${esc((x.name || '').replace(/[-\s]*\$$/, '').replace(/ (Ltd|Limited)\.?$/i, ''))}</small><div class="row"><i class="edge" style="background:${col}"></i><span class="lg" style="color:${col}">${esc(String(x.symbol).slice(0, 2))}${limg(x.symbol)}</span><b class="${String(x.symbol).length > 9 ? 'sm2' : String(x.symbol).length > 7 ? 'sm1' : ''}">${esc(x.symbol)}</b></div></div>
+      <div class="mid num"><span class="pb ${sell ? 'l' : 'w'}"><span class="nn">Kal subah</span><b>${sell ? 'SELL' : 'BUY'}</b></span></div>
+      <div class="sd r"><small class="imp ${sell ? 'n' : vs ? 'v' : ''}">${sell ? 'Negative news' : vs ? 'Very high impact' : 'High impact'}</small><div class="row"><b class="${sell ? 'dn' : 'up'}">${Math.min(5, Number(x.strength) || 4)}/5</b><span class="lg bolt${sell ? ' sl' : ''}" style="color:${scol}"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><i class="edge" style="background:${scol}"></i></div></div>
+    </div>
+    <div class="af"><span class="fl"><em class="hz hb">Pre-open</em><span class="lvt">9:15 AM</span></span><span class="fr">Close <b>₹${px(x.close)}</b></span></div>
+  </div>`;
   });
   el.innerHTML = h + `<p class="xfoot">5%+ gap-up ho to peechha mat karo · Sirf jaankari, advice nahi</p>`;
 }
-const TOPICS = [[/repo|rbi|rate cut|rate hike|fed|fomc/i, 'Byaaj dar'], [/tariff|trade (deal|pact|war)|fta|export|import duty/i, 'Tariff / Vyapar'], [/war|strike|missile|military|attack|border|iran|israel|pakistan|china|russia|ukraine/i, 'Jung / Tanav'],
-  [/crude|oil|opec|brent|lng|gas/i, 'Kaccha tel'], [/sanction/i, 'Pratibandh'], [/fii|fpi|foreign investor/i, 'Videshi paisa'], [/gdp|growth|pmi|iip|inflation|cpi|wpi/i, 'Arthvyavastha'],
-  [/rupee|dollar/i, 'Rupaya'], [/budget|tax|gst|policy|scheme|government|minister|pm modi/i, 'Sarkar / Policy'], [/wall street|dow|nasdaq|s&p|global market/i, 'Global bazaar'], [/monsoon|imd/i, 'Monsoon'], [/sebi/i, 'SEBI']];
-const topicOf = (h) => (TOPICS.find(([rx]) => rx.test(h || '')) || [0, 'Badi khabar'])[1];
+const TOPICS = [[/repo|rbi|rate cut|rate hike|fed|fomc/i, 'Byaaj dar', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg>', '#7a5af8', '#f4f3ff'], [/tariff|trade (deal|pact|war)|fta|export|import duty/i, 'Tariff / Vyapar', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h13v10H3z"/><path d="M16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg>', '#0e9384', '#f0fdf9'], [/war|strike|missile|military|attack|border|iran|israel|pakistan|russia|ukraine|defen[cs]e/i, 'Jung / Tanav', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/></svg>', '#d92d20', '#fef3f2'], [/crude|oil|opec|brent|lng|gas/i, 'Kaccha tel', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>', '#b54708', '#fffaeb'], [/sanction/i, 'Pratibandh', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>', '#c11574', '#fdf2fa'], [/fii|fpi|foreign investor/i, 'Videshi paisa', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>', '#2f6fc4', '#eef5fd'], [/gdp|growth|pmi|iip|inflation|cpi|wpi/i, 'Arthvyavastha', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></svg>', '#2f6fc4', '#eef5fd'], [/rupee|dollar/i, 'Rupaya', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5h10M7 9h10M7 5c5 0 6 8 0 8l7 6"/></svg>', '#067647', '#ecfdf3'], [/budget|tax|gst|policy|scheme|government|minister|pm modi/i, 'Sarkar / Policy', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/></svg>', '#475467', '#f2f4f7'], [/wall street|dow|nasdaq|s&p|global market|china|japan|europe/i, 'Global bazaar', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>', '#2f6fc4', '#eef5fd'], [/monsoon|imd|rain/i, 'Monsoon', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16a4 4 0 1 1 1-7.9A5 5 0 0 1 18 9a3.5 3.5 0 0 1-1 7z"/><path d="M8 19l-1 2M12 19l-1 2M16 19l-1 2"/></svg>', '#0086c9', '#f0f9ff'], [/sebi/i, 'SEBI', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/></svg>', '#475467', '#f2f4f7']];
+const TOPIC0 = [0, 'Badi khabar', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13a1 1 0 0 1 1 1v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M8 9h6M8 13h6"/></svg>', '#475467', '#f2f4f7'];
+const topicT = (h) => TOPICS.find(([rx]) => rx.test(h || '')) || TOPIC0;
+const topicOf = (h) => topicT(h)[1];
+const topicIc = (h) => { const t = topicT(h); return `<span class="tpi" style="color:${t[3]};background:${t[4]}">${t[2]}</span>`; };
+function boxCard(o, i) {
+  const col = colOf(o.sym), sell = !o.up, scol = sell ? '#df514c' : '#1e9e4f';
+  return `<div class="ac pre1" style="animation-delay:${Math.min(i, 8) * 50}ms">
+    <div class="lvbar ${o.barCls}"><span>${o.barIc}${o.bar}</span><span class="lva">${ic('clock', 12)}<b class="ntm"><small class="ntl">News</small> ${esc(o.time || '')}</b></span></div>
+    <div class="ah"><span class="ahl"><span class="aht">${esc(o.cat)}</span>${o.copy ? `<span class="cpy" role="button" aria-label="Copy ${esc(o.sym)}" data-csym="${esc(o.sym)}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><span class="cpt">Copy</span></span>` : ''}</span>${o.url ? `<a class="dt2" href="${esc(o.url)}" target="_blank" rel="noopener">News<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a>` : ''}</div>
+    <div class="am">
+      <div class="sd l"><small>${esc(o.name || '')}</small><div class="row"><i class="edge" style="background:${col}"></i><span class="lg" style="color:${col}">${esc(String(o.sym).slice(0, 2))}${o.logo === false ? '' : limg(o.sym)}</span><b class="${String(o.sym).length > 9 ? 'sm2' : String(o.sym).length > 7 ? 'sm1' : ''}">${esc(o.sym)}</b></div></div>
+      <div class="mid num"><span class="pb ${sell ? 'l' : 'w'}"><span class="nn">${esc(o.midLbl)}</span><b>${o.midVal}</b></span></div>
+      <div class="sd r"><small class="imp ${sell ? 'n' : 'v'}">${esc(o.rLbl)}</small><div class="row"><b class="${sell ? 'dn' : 'up'}">${o.rVal}</b><span class="lg bolt${sell ? ' sl' : ''}" style="color:${scol}"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><i class="edge" style="background:${scol}"></i></div></div>
+    </div>
+    <div class="af"><span class="fl"><em class="hz ${o.hzCls || 'hi'}">${esc(o.hz)}</em></span><span class="fr">${o.foot || ''}</span></div>
+  </div>`;
+}
 function renderMkt() {
   const el = $('mktbody'); if (!el) return;
   if (!active()) { el.innerHTML = lockHtml('home'); return; }
   const M = (D.feed || []).filter((f) => f.symbol === 'NIFTY' && (f.dir || f.nifty_chg != null)).sort((a, b) => tsOf(b.date, b.time) - tsOf(a.date, a.time)).slice(0, 40);
   if (!M.length) { el.innerHTML = emptyX(SVGI.chart, 'Abhi koi Nifty signal nahi', 'Poore market ko hilane wali khabar aate hi yahan dikhega.'); return; }
   let h = '', last = '';
-  M.forEach((f) => {
+  M.forEach((f, i) => {
     if (f.date !== last) { last = f.date; h += `<div class="xday">${esc(dLbl(f.date))}</div>`; }
-    const dn = f.dir ? f.dir === 'DOWN' : (f.nifty_chg || 0) < 0, u = link(f.source_url);
-    h += `<${u ? `a href="${esc(u)}" target="_blank" rel="noopener"` : 'div'} class="nsig ${dn ? 's' : 'b'}">
-      <span class="nar">${dn ? '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l10 10M17 9v8H9"/></svg>' : '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>'}</span>
-      <div class="nmid"><b>NIFTY ${dn ? 'neeche' : 'upar'}</b><small>${esc(topicOf(f.headline))} · ${esc(f.time || '')}</small></div>
-      <div class="nrt">${f.nifty ? `<b class="num">${Number(f.nifty).toLocaleString('en-IN', {maximumFractionDigits: 0})}</b>` : ''}${f.nifty_chg != null ? `<small class="num">${f.nifty_chg > 0 ? '+' : ''}${Number(f.nifty_chg).toFixed(2)}%</small>` : ''}</div></${u ? 'a' : 'div'}>`;
+    const dn = f.dir ? f.dir === 'DOWN' : (f.nifty_chg || 0) < 0;
+    h += boxCard({sym: 'NIFTY', name: 'Nifty 50 · poora market', logo: false, up: !dn, bar: 'NIFTY NEWS', barCls: 'nfb', barIc: SVGI.chart, time: f.time, cat: 'Market news · NSE', copy: false, url: link(f.source_url),
+      midLbl: 'Nifty', midVal: dn ? 'Neeche' : 'Upar', rLbl: 'Nifty abhi', rVal: f.nifty ? Number(f.nifty).toLocaleString('en-IN', {maximumFractionDigits: 0}) : '—',
+      hz: 'Nifty / Bank Nifty', foot: f.nifty_chg != null ? `Aaj <b class="${dn ? 'dn' : ''}">${f.nifty_chg > 0 ? '+' : ''}${Number(f.nifty_chg).toFixed(2)}%</b>` : ''}, i);
   });
   el.innerHTML = h;
+}
+function topPick(w) {
+  let best = null;
+  (w.effects || []).forEach((f, fi) => (f.stocks || []).forEach((x, xi) => {
+    const up = f.side === 'BUY', p = x.p == null ? null : Number(x.p);
+    const sc = (p == null ? 0 : (up ? p : -p)) * 10 - fi * 2 - xi * 0.5 + (up ? 1 : 0);   // khabar ki disha me sabse tez chal raha share
+    if (!best || sc > best.sc) best = {s: x.s, p, up, sec: (f.sector || '').split(/[(,·]/)[0].trim(), sc};
+  }));
+  return best;
 }
 function renderWld() {
   const el = $('wldbody'); if (!el) return;
   if (!active()) { el.innerHTML = lockHtml('home'); return; }
   const W = [...(D.world || [])].sort((a, b) => tsOf(b.date, b.time) - tsOf(a.date, a.time)).slice(0, 30);
-  if (!W.length) { el.innerHTML = emptyX(SVGI.globe, 'Abhi koi videshi signal nahi', 'Jung, tariff, tel jaisi khabar aate hi shares yahan dikhenge.'); return; }
+  if (!W.length) { el.innerHTML = emptyX(SVGI.globe, 'Abhi koi videshi signal nahi', 'Badi videshi khabar aate hi top share yahan dikhega.'); return; }
   let h = '', last = '';
-  W.forEach((w) => {
+  W.forEach((w, i) => {
+    const x = topPick(w); if (!x) return;
     if (w.date !== last) { last = w.date; h += `<div class="xday">${esc(dLbl(w.date))}</div>`; }
-    const u = link(w.source_url), rows = [];
-    (w.effects || []).forEach((f) => (f.stocks || []).slice(0, 4).forEach((x) => rows.push({s: x.s, p: x.p, up: f.side === 'BUY', sec: (f.sector || '').split(/[(,·]/)[0].trim()})));
-    h += `<section class="hsx"><div class="hsh"><span class="hsi b">${SVGI.globe}</span><div><b>${esc(topicOf(w.headline))}</b><small>${esc(w.time || '')}</small></div>${u ? `<a class="xlk" style="margin-left:auto" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Khabar">${EXT}</a>` : ''}</div>
-      ${rows.slice(0, 8).map((x) => `<div class="hsr"><span class="hav" style="--c:${avC(x.s)}"><b>${esc(x.s.slice(0, 2))}</b>${limg(x.s)}</span><div class="hsn"><b>${esc(x.s)}</b><small>${esc(x.sec)}</small></div>${x.p != null ? `<span class="hpx num ${x.p >= 0 ? 'g' : 'r'}">${x.p > 0 ? '+' : ''}${Number(x.p).toFixed(1)}%</span>` : ''}${sigPill(x.up)}<button class="hcp" data-csym="${esc(x.s)}" aria-label="Copy"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>`).join('')}</section>`;
+    h += boxCard({sym: x.s, name: x.sec, up: x.up, bar: 'WORLD NEWS', barCls: 'wdb', barIc: SVGI.globe, time: w.time, cat: (x.sec || 'Sector') + ' · NSE', copy: true, url: link(w.source_url),
+      midLbl: 'World news', midVal: x.up ? 'BUY' : 'SELL', rLbl: 'High impact', rVal: '4/5',
+      hz: 'Intraday', foot: x.p != null ? `Aaj <b class="${x.p < 0 ? 'dn' : ''}">${x.p > 0 ? '+' : ''}${x.p.toFixed(1)}%</b>` : ''}, i);
   });
   el.innerHTML = h;
 }
@@ -2855,7 +2792,6 @@ function openBell() {
 function render() { renderHead(); if (page === 'home') renderHome(); else if (page === 'pre') renderPre(); else if (page === 'news') renderNews(); else if (page === 'rec') renderRec(); else if (page === 'acct') renderAcct(); try { navDots(); bellDot(); } catch (e) {} }
 function go(p) {
   const ft = document.querySelector('.foot'); if (ft) ft.hidden = p !== 'home';
-  if (p === 'pre') p = 'home';
   if (['mkt', 'wld'].includes(p)) { ntab = p; p = 'news'; }
   page = p; ['home', 'pre', 'news', 'rec', 'acct', 'guide'].forEach((x) => { $('p-' + x).hidden = x !== p; });
   if (p === 'pre') { try { localStorage.setItem('m365_seen_pre', String(Date.now())); } catch (e) {} }
