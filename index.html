@@ -19,6 +19,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset
 .up{color:var(--g)}.dn{color:var(--r)}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @keyframes pulse{0%{transform:scale(.5);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+.cpy{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin-left:5px;border-radius:7px;border:1px solid #e0e3eb;background:#fff;color:#387ed1;flex:0 0 auto;vertical-align:middle}
+.sd.l .row b.sm1{font-size:12.5px!important;letter-spacing:-.2px}.sd.l .row b.sm2{font-size:11.2px!important;letter-spacing:-.3px}.sd.l .row{gap:6px}
+.cpy:active{background:#eef4fc}.cpy.ok{color:#1e9e4f;border-color:#bfe3cc;background:#effaf3}
+#cptoast{position:fixed;left:50%;bottom:86px;transform:translate(-50%,12px);background:#2b2b2b;color:#fff;font-size:13px;font-weight:600;padding:9px 14px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:9999;white-space:nowrap}
+#cptoast.on{opacity:1;transform:translate(-50%,0)}
 </style>
 </head>
 <body>
@@ -1941,7 +1946,7 @@ function card(c, i) {
     ${live ? `<div class="lvbar"><span><i></i>LIVE NEWS</span><span class="lva">${ic('clock', 12)}<b class="ntm"><small class="ntl">News</small> ${esc(new Date(tOf(c)).toLocaleTimeString('en-IN', {hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata'}).toUpperCase())}</b><span class="nag">· ${esc(ago(tOf(c)))}</span></span></div>` : res(c) ? `<div class="lvbar clz"><span>${ic('check', 12)}CLOSED</span><em class="clh">${c.horizon === 'Intraday' ? 'Intraday' : 'BTST'}</em><span class="lva">${ic('clock', 12)}${esc(soldAt(c).replace('Sold next day · ', 'Next day · '))}</span></div>` : ''}
     <div class="ah"><span>${esc(cat(c))} · ${esc(c.exchange === 'BSE' ? 'BSE' : 'NSE')}</span><span class="dt2">Details<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></span></div>
     <div class="am">
-      <div class="sd l"><small>${esc((c.name || '').replace(/ (Ltd|Limited)\.?$/i, ''))}</small><div class="row"><i class="edge" style="background:${col}"></i><span class="lg" style="color:${col}">${esc(String(c.symbol).slice(0, 2))}${limg(c.symbol)}</span><b>${esc(c.symbol)}</b></div></div>
+      <div class="sd l"><small>${esc((c.name || '').replace(/[-\s]*\$$/, '').replace(/ (Ltd|Limited)\.?$/i, ''))}</small><div class="row"><i class="edge" style="background:${col}"></i><span class="lg" style="color:${col}">${esc(String(c.symbol).slice(0, 2))}${limg(c.symbol)}</span><b class="${String(c.symbol).length > 9 ? 'sm2' : String(c.symbol).length > 7 ? 'sm1' : ''}">${esc(c.symbol)}</b><span class="cpy" role="button" aria-label="Copy ${esc(c.symbol)}" data-csym="${esc(c.symbol)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg></span></div></div>
       <div class="mid num">${big}</div>
       <div class="sd r"><small class="imp ${sell ? 'n' : vs ? 'v' : ''}">${sell ? 'Negative news' : vs ? 'Very high impact' : 'High impact'}</small><div class="row"><b class="${sell ? 'dn' : 'up'}">${Math.min(5, Number(c.strength) || 4)}/5</b><span class="lg bolt${sell ? ' sl' : ''}" style="color:${scol}"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><i class="edge" style="background:${scol}"></i></div></div>
     </div>
@@ -2310,7 +2315,7 @@ function renderAcct() {
     <div class="agrp" style="margin-top:14px">
     ${row('out', 'Log out', 'Remove your details from this phone', 'data-lo="1"', '', 'r')}
     </div>
-    <p class="ver">Munafa365 · v114</p>`;
+    <p class="ver">Munafa365 · v115</p>`;
 }
 
 function openPage(h, back) {
@@ -2498,6 +2503,10 @@ function go(p) {
   const pg = $('p-' + p); if (pg) { pg.classList.remove('pgin'); void pg.offsetWidth; pg.classList.add('pgin'); }
 }
 document.addEventListener('click', (e) => {
+  const cs = e.target.closest('[data-csym]'); if (cs) { e.preventDefault(); e.stopPropagation(); const t = cs.dataset.csym; try { if (window.NT && NT.copy) NT.copy(t); else navigator.clipboard.writeText(t); } catch (er) {}
+    cs.classList.add('ok'); cs.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    let tt = document.getElementById('cptoast'); if (!tt) { tt = document.createElement('div'); tt.id = 'cptoast'; document.body.appendChild(tt); }
+    tt.textContent = t + ' copied — paste in Zerodha'; tt.className = 'on'; clearTimeout(tt._h); tt._h = setTimeout(() => { tt.className = ''; }, 1800); return; }
   if (e.target.closest('[data-scroll]')) { const t = document.querySelector('#p-home .sec'); if (t) window.scrollTo({top: t.getBoundingClientRect().top + scrollY - 70, behavior: 'smooth'}); return; }
   if (e.target.closest('[data-buy]')) return openBuy();
   if (e.target.closest('[data-altest]')) { const n = NB(); if (n) { n.testAlert(); } return; }
@@ -2546,7 +2555,7 @@ const REMOTE = 'https://raw.githubusercontent.com/trade49official-rgb/munafa365-
 const local = () => (window.NT && NT.getData) ? Promise.resolve(JSON.parse(NT.getData())) : fetch('data.json', {cache: 'no-store'}).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
 const getData = () => fetch(REMOTE + '?t=' + Date.now(), {cache: 'no-store'}).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => (d && d.calls) ? d : local()).catch(local);
 let first = true;
-const boot = (d) => { D = d; D.calls = D.calls || []; D.feed = D.feed || []; applyConfig(); syncSub(); if (first) { first = false; go(['rec', 'guide', 'acct'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home'); } else render(); };
+const boot = (d) => { D = d; D.calls = D.calls || []; D.feed = D.feed || []; D.calls.forEach((c) => { if (c && c.name && typeof c.name === 'object') c.name = c.name.FullN || c.name.SeriesN || c.symbol; }); applyConfig(); syncSub(); if (first) { first = false; go(['rec', 'guide', 'acct'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home'); } else render(); };
 window.ntReload = () => getData().then(boot).catch(() => {});
 getData().then(boot).catch(() => { $('feed').innerHTML = '<div class="empty"><div><b>Could not load</b>Please check your internet and reopen the app.</div></div>'; });
 setInterval(() => window.ntReload(), 45000);
