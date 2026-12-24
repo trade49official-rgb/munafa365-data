@@ -26,6 +26,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset
 #cptoast{position:fixed;left:50%;bottom:86px;transform:translate(-50%,12px);background:#2b2b2b;color:#fff;font-size:13px;font-weight:600;padding:9px 14px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:9999;white-space:nowrap}
 #cptoast.on{opacity:1;transform:translate(-50%,0)}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 <style>
@@ -688,7 +689,7 @@ main{padding:0 18px 96px}
 .gw .eq{height:70px;margin-top:6px}
 /* nav + sheet */
 .bn{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-.bn .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.bn .wrap{display:grid;grid-template-columns:repeat(6,1fr)}
 .bt{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:60px;justify-content:center;font-size:12px;color:#7a8191;text-align:center}
 .bt svg{width:24px;height:24px}
 .bt[aria-current=page]{color:var(--acc);font-weight:500}
@@ -1827,6 +1828,58 @@ img{-webkit-user-drag:none}
 #feed .ac.na .mbar .md.n{animation:none!important;left:var(--nw)!important}
 #feed .ac.na .ah,#feed .ac.na .am,#feed .ac.na .af{animation:none!important}
 #feed .ac.na,#p-home .ac.na{animation:none!important;opacity:1!important;transform:none!important}
+.btw{position:relative;display:inline-flex}.bdot{position:absolute;top:-1px;right:-4px;width:8px;height:8px;border-radius:50%;background:#df514c;border:1.5px solid #fff}
+.ponote{margin:10px 0 14px;padding:9px 12px;border-radius:8px;background:#fff8ec;border:1px solid #f3dfb8;color:#7a5a12;font-size:12.5px;line-height:1.45}
+.pod{margin:16px 2px 8px;font-size:12px;font-weight:700;color:#7a8191;text-transform:uppercase;letter-spacing:.4px}
+.po{background:#fff;border:1px solid #e6e8ee;border-radius:8px;padding:12px 13px;margin-bottom:10px}
+.poh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.poh b{font-size:15px;color:#2b2b2b;letter-spacing:.2px}
+.pos{font-size:11px;font-weight:800;padding:3px 7px;border-radius:5px;letter-spacing:.3px}.pos.by{background:#e9f7ef;color:#1e9e4f}.pos.sl{background:#fdeceb;color:#df514c}
+.pot{margin-left:auto;font-size:11.5px;color:#7a8191;white-space:nowrap}.pon{font-size:12.5px;color:#7a8191;margin-top:3px}
+.pohd{margin:8px 0 9px;font-size:13.5px;line-height:1.45;color:#2b2b2b}
+.pom{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:#5b6270}.pom b{color:#2b2b2b}
+.pow{margin:9px 0 0;padding-left:17px;font-size:12px;color:#5b6270;line-height:1.5}
+.pol{display:inline-block;margin-top:9px;font-size:12.5px;font-weight:700;color:#387ed1;text-decoration:none}
+.mkn{font-size:13px;font-weight:700;color:#444}.mkc{font-size:12px;font-weight:700}.mkc.up{color:#1e9e4f}.mkc.dn{color:#df514c}
+.poe{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:42px 18px;color:#7a8191;font-size:12.5px}.poe b{color:#444;font-size:14px}
+.bt{font-size:11px}
+
+/* ---- Sathi-style theme: Profile, Subscription, Track record, Pre-open, Nifty, sheets, nav (Home unchanged) ---- */
+#p-acct,#p-rec,#p-pre,#p-mkt,#p-guide,#sheet .sh-c{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#101828}
+#p-acct h1,#p-rec h1,#p-pre h1.t,#p-mkt h1.t,#p-guide h1.t{font-size:24px;font-weight:700;letter-spacing:-.02em}
+#p-pre .sub2,#p-mkt .sub2{color:#667085;font-size:13px}
+#p-acct .pc3{border-radius:20px!important;background:linear-gradient(120deg,#eff8ff 0%,#f4f3ff 55%,#fdf2fa 100%)!important;border:1px solid #e0eaff!important;box-shadow:0 12px 26px -18px rgba(31,95,176,.45)!important;color:#101828}
+#p-acct .pc3 .rays{opacity:.35}
+#p-acct .av3{box-shadow:0 0 0 3px #fff,0 6px 14px -6px rgba(56,126,209,.55)}
+#p-acct .fcard,#p-rec .fcard{border-radius:18px!important;border:1px solid #eaecf0!important;box-shadow:0 1px 2px rgba(16,24,40,.04)!important;background:#fff}
+#p-acct .fcard .fbtn,#p-acct button.fbtn,#sheet button.fbtn{height:48px!important;border:0!important;border-radius:999px!important;background:linear-gradient(90deg,#387ed1,#e0245e)!important;color:#fff!important;font-weight:700!important;box-shadow:0 8px 18px -8px rgba(224,36,94,.55)!important;transition:transform .15s,box-shadow .2s}
+#p-acct button.fbtn:active,#sheet button.fbtn:active{transform:scale(.97)}
+#p-acct .fpill{border-radius:999px}
+#p-acct .ftrio>div{border-radius:16px!important;border:1px solid #eaecf0!important;background:#fff!important;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+#p-acct .agrp{border-radius:16px!important;border:1px solid #eaecf0!important;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+#p-acct .arow{padding:13px 14px!important;transition:background .15s}#p-acct .arow:active{background:#f9fafb}
+#p-acct .ai{width:38px!important;height:38px!important;border-radius:11px!important;background:#eef5fd!important;color:#387ed1!important;display:grid!important;place-items:center}
+#p-acct .ai.g{background:#ecfdf3!important;color:#067647!important}#p-acct .ai.r{background:#fef3f2!important;color:#b42318!important}
+#p-acct .at b{font-size:14px;font-weight:600}#p-acct .at small{color:#667085}
+#p-acct .feb{font-size:12px;font-weight:600;color:#667085;text-transform:uppercase;letter-spacing:.05em}
+#sheet .sh-c{border-radius:22px 22px 0 0!important}
+#sheet input,#sheet textarea{border-radius:12px!important;border:1px solid #d0d5dd!important;height:46px}
+#sheet input:focus{border-color:#387ed1!important;box-shadow:0 0 0 3px rgba(56,126,209,.13)!important;outline:0}
+.bn{background:rgba(255,255,255,.96)!important;backdrop-filter:blur(12px);border-top:1px solid #eaecf0!important}
+.bt{font-family:'Inter',system-ui,sans-serif;font-weight:500;color:#667085}
+.bt svg{transition:background .2s,padding .2s;border-radius:10px}
+.bt[aria-current=page]{color:#387ed1}.bt[aria-current=page] svg{background:#eef5fd;padding:3px 11px;width:46px!important;box-sizing:content-box}
+.po{border-radius:18px!important;border:1px solid #eaecf0!important;box-shadow:0 1px 2px rgba(16,24,40,.04);padding:14px!important}
+.po .pos{border-radius:999px;padding:4px 10px}
+.ponote{border-radius:12px!important;background:#fffaeb!important;border-color:#fedf89!important;color:#b54708!important;font-weight:500}
+.pod{color:#667085!important;letter-spacing:.05em!important}
+.pol{display:inline-flex!important;align-items:center;height:34px;padding:0 14px;border-radius:999px;background:#eef5fd;color:#1f5fb0!important}
+.poe{border:1px dashed #d0d5dd;border-radius:16px;background:#fcfcfd;margin-top:12px}
+.wfx{display:grid;gap:8px;margin-top:4px}.wf{border-radius:14px;padding:10px 12px;border:1px solid #eaecf0}
+.wf.up{background:#f6fef9;border-color:#d1fadf}.wf.dn{background:#fffbfa;border-color:#fee4e2}
+.wf h4{margin:0 0 6px;font-size:12.5px;font-weight:700;display:flex;align-items:center;gap:6px}.wf.up h4{color:#067647}.wf.dn h4{color:#b42318}
+.wst{display:flex;flex-wrap:wrap;gap:6px}.wst span{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 4px 0 10px;border-radius:999px;background:#fff;border:1px solid #eaecf0;font-size:12px;font-weight:600;color:#344054}
+.wst span em{font-style:normal;font-weight:700}.wst span em.u{color:#067647}.wst span em.d{color:#b42318}
+.wst .cpy{height:22px;padding:0 6px;margin:0}.wst .cpy .cpt{display:none}
 </style>
 <header class="hd"><div class="wrap"><div class="hd1">
   <div class="brand"><span class="av"><svg width="27" height="27" viewBox="0 0 512 512" aria-hidden="true"><path d="M112 392V170l60-20 84 120 96-152 58-18v292h-60V232l-94 140-84-120v140z" fill="#00a86b"/><path d="M352 118l58-18v60z" fill="#007a52"/></svg></span><span class="bn1">Munafa<em>365</em></span></div>
@@ -1857,6 +1910,9 @@ img{-webkit-user-drag:none}
     <div id="emp"></div>
     <div id="feed"></div>
   </section>
+  <section class="pg" id="p-pre" hidden><div id="prebody"></div></section>
+  <section class="pg" id="p-mkt" hidden><div id="mktbody"></div></section>
+  <section class="pg" id="p-wld" hidden><div id="wldbody"></div></section>
   <section class="pg" id="p-rec" hidden><div id="recbody"></div></section>
   <section class="pg" id="p-acct" hidden><div id="acctbody"></div></section>
   <section class="pg" id="p-guide" hidden>
@@ -1882,7 +1938,10 @@ img{-webkit-user-drag:none}
 <div id="sheet" hidden><div class="sh-bg" data-close></div><div class="sh-c" role="dialog" aria-modal="true" aria-label="Details"><div class="grab"></div><button class="xb" data-close aria-label="Close">✕</button><div id="sb"></div></div></div>
 <nav class="bn" aria-label="Main"><div class="wrap">
   <button class="bt" data-p="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
-  <button class="bt" data-p="rec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>Track record</button>
+  <button class="bt" data-p="pre"><span class="btw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><i class="bdot" id="dot-pre" hidden></i></span>Pre-open</button>
+  <button class="bt" data-p="mkt"><span class="btw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/></svg><i class="bdot" id="dot-mkt" hidden></i></span>Nifty</button>
+  <button class="bt" data-p="wld"><span class="btw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><i class="bdot" id="dot-wld" hidden></i></span>World</button>
+  <button class="bt" data-p="rec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>Record</button>
   <button class="bt" data-p="acct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Account</button>
 </div></nav>
 
@@ -2316,7 +2375,7 @@ function renderAcct() {
     <div class="agrp" style="margin-top:14px">
     ${row('out', 'Log out', 'Remove your details from this phone', 'data-lo="1"', '', 'r')}
     </div>
-    <p class="ver">Munafa365 · v116</p>`;
+    <p class="ver">Munafa365 · v117</p>`;
 }
 
 function openPage(h, back) {
@@ -2495,10 +2554,81 @@ function alertCard() {
     ${bat ? '' : `<button class="albat" data-albat="1">${ic('shield', 15)}<span><b>Allow in background</b><small>So alerts never stop. Tap and choose “Allow”.</small></span></button>`}` : ''}</div>`;
 }
 function renderHead() { syncAlerts(); const t = Date.parse(D.updated_at); $('upd').textContent = 'Live'; $('wpv').innerHTML = active() ? '<em class="wpt">PRO</em><span class="wpd">' + daysLeft() + ' days left</span>' : '<span class="wpd">Get Pro</span>'; document.querySelector('.wp').classList.toggle('free', !active()); }
-function render() { renderHead(); if (page === 'home') renderHome(); else if (page === 'rec') renderRec(); else if (page === 'acct') renderAcct(); }
+
+const CPY = (sym) => `<span class="cpy" role="button" aria-label="Copy ${esc(sym)}" data-csym="${esc(sym)}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><span class="cpt">Copy</span></span>`;
+const dLbl = (d) => { const t = istDate(Date.now()), y = istDate(Date.now() - 864e5); return d === t ? 'Today' : d === y ? 'Yesterday' : new Date(d + 'T00:00:00').toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short'}); };
+const seenAt = (k) => { try { return Number(localStorage.getItem('m365_seen_' + k) || 0); } catch (e) { return 0; } };
+const tsOf = (d, hm) => { const m = /(\d+):(\d+)\s*(AM|PM)?/i.exec(hm || ''); if (!m) return new Date(d + 'T00:00:00+05:30').getTime(); let h = +m[1] % 12; if (!m[3]) h = +m[1]; else if (/pm/i.test(m[3])) h += 12; return new Date(`${d}T${String(h).padStart(2, '0')}:${m[2]}:00+05:30`).getTime(); };
+function navDots() {
+  if (!D) return;
+  const P = D.preopen || [], M = (D.feed || []).filter((f) => f.symbol === 'NIFTY');
+  const np = P.some((x) => tsOf(x.news_date, x.news_time) > seenAt('pre')), nm = M.some((f) => tsOf(f.date, f.time) > seenAt('mkt'));
+  const a = $('dot-pre'), b = $('dot-mkt'); if (a) a.hidden = !np || page === 'pre'; if (b) b.hidden = !nm || page === 'mkt';
+  const nw = (D.world || []).some((w) => tsOf(w.date, w.time) > seenAt('wld')), c = $('dot-wld'); if (c) c.hidden = !nw || page === 'wld';
+}
+function renderPre() {
+  const el = $('prebody'); if (!el) return;
+  if (!active()) { el.innerHTML = lockHtml('home'); return; }
+  const P = [...(D.preopen || [])].sort((a, b) => tsOf(b.news_date, b.news_time) - tsOf(a.news_date, a.news_time));
+  let h = `<h1 class="t">Pre-open</h1><p class="sub2">Market band hone ke baad aayi damdaar khabar. Subah <b>9:00–9:08</b> pre-open me order laga sakte ho.</p>
+    <div class="ponote">Share 5% se zyada upar khule to peechha mat karo. Sirf jaankari, advice nahi.</div>`;
+  if (!P.length) { el.innerHTML = h + `<div class="poe"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#9aa1ad" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><b>Abhi koi pre-open alert nahi</b><span>Shaam 3:30 se raat 11:30 aur subah 6 se 9 baje tak khabar check hoti hai.</span></div>`; return; }
+  let last = '';
+  P.forEach((x) => {
+    if (x.news_date !== last) { last = x.news_date; h += `<div class="pod">${esc(dLbl(x.news_date))}</div>`; }
+    const sell = x.call === 'SELL', u = link(x.source_url);
+    h += `<div class="po"><div class="poh"><span class="pos ${sell ? 'sl' : 'by'}">${sell ? 'SELL' : 'BUY'}</span><b>${esc(x.symbol)}</b>${CPY(x.symbol)}<span class="pot">News ${esc(x.news_time || '')}</span></div>
+      <div class="pon">${esc((x.name || '').replace(/[-\s]*\$$/, '').replace(/ (Ltd|Limited)\.?$/i, ''))}</div>
+      <p class="pohd">${esc(x.headline || '')}</p>
+      <div class="pom"><span>Band bhav <b>₹${px(x.close)}</b></span><span>Strength <b>${esc(x.strength || '')}/5</b></span><span>${esc(x.src || '')}</span></div>
+      ${(x.why || []).length ? `<ul class="pow">${x.why.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}
+      ${u ? `<a class="pol" href="${esc(u)}" target="_blank" rel="noopener">Filing padho ›</a>` : ''}</div>`;
+  });
+  el.innerHTML = h;
+}
+function renderMkt() {
+  const el = $('mktbody'); if (!el) return;
+  if (!active()) { el.innerHTML = lockHtml('home'); return; }
+  const M = (D.feed || []).filter((f) => f.symbol === 'NIFTY').sort((a, b) => tsOf(b.date, b.time) - tsOf(a.date, a.time)).slice(0, 60);
+  let h = `<h1 class="t">Nifty</h1><p class="sub2">Poore market ko hilane wali khabar — jab Nifty usi taraf chal raha ho.</p>`;
+  if (!M.length) { el.innerHTML = h + `<div class="poe"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#9aa1ad" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/></svg><b>Abhi koi Nifty khabar nahi</b><span>Market ke samay badi khabar aate hi yahan dikhegi.</span></div>`; return; }
+  let last = '';
+  M.forEach((f) => {
+    if (f.date !== last) { last = f.date; h += `<div class="pod">${esc(dLbl(f.date))}</div>`; }
+    const dn = f.dir ? f.dir === 'DOWN' : (f.nifty_chg != null ? f.nifty_chg < 0 : false), u = link(f.source_url);
+    const ch = f.nifty_chg != null ? `<span class="mkc ${dn ? 'dn' : 'up'}">${f.nifty_chg > 0 ? '+' : ''}${Number(f.nifty_chg).toFixed(2)}%</span>` : '';
+    h += `<div class="po pmk"><div class="poh"><span class="pos ${dn ? 'sl' : 'by'}">${dn ? '▼ Girawat' : '▲ Tezi'}</span><b>NIFTY</b>${f.nifty ? `<span class="mkn">${Number(f.nifty).toLocaleString('en-IN', {maximumFractionDigits: 0})}</span>` : ''}${ch}<span class="pot">${esc(f.time || '')}</span></div>
+      <p class="pohd">${esc(f.headline || '')}</p>
+      <div class="pom"><span>${dn ? 'Poore market me girawat ho sakti hai' : 'Poore market me tezi ho sakti hai'}</span></div>
+      ${u ? `<a class="pol" href="${esc(u)}" target="_blank" rel="noopener">Puri khabar ›</a>` : ''}</div>`;
+  });
+  el.innerHTML = h;
+}
+
+function renderWld() {
+  const el = $('wldbody'); if (!el) return;
+  if (!active()) { el.innerHTML = lockHtml('home'); return; }
+  const W = [...(D.world || [])].sort((a, b) => tsOf(b.date, b.time) - tsOf(a.date, a.time)).slice(0, 60);
+  let h = `<h1 class="t">International</h1><p class="sub2">Jung, tariff, sanctions, tel, desh-desh ke jhagde — kis sector aur share ko fayda ya nuksaan.</p>`;
+  if (!W.length) { el.innerHTML = h + `<div class="poe"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#9aa1ad" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><b>Abhi koi badi videshi khabar nahi</b><span>Subah 6 se raat 11:30 tak duniya ki khabar dekhi jaati hai.</span></div>`; return; }
+  let last = '';
+  W.forEach((w) => {
+    if (w.date !== last) { last = w.date; h += `<div class="pod">${esc(dLbl(w.date))}</div>`; }
+    const u = link(w.source_url);
+    const fx = (w.effects || []).map((f) => { const up = f.side === 'BUY';
+      const st = (f.stocks || []).map((x) => `<span>${esc(x.s)}${x.p != null ? `<em class="${x.p >= 0 ? 'u' : 'd'}">${x.p > 0 ? '+' : ''}${Number(x.p).toFixed(1)}%</em>` : ''}${CPY(x.s)}</span>`).join('');
+      return `<div class="wf ${up ? 'up' : 'dn'}"><h4>${up ? '▲ Fayda' : '▼ Nuksaan'} · ${esc(f.sector || '')}</h4><div class="wst">${st}</div></div>`; }).join('');
+    h += `<div class="po"><div class="poh"><span class="pos by" style="background:#eef5fd;color:#1f5fb0">🌍 World</span><span class="pot">${esc(w.time || '')}</span></div>
+      <p class="pohd">${esc(w.headline || '')}</p><div class="wfx">${fx}</div>
+      ${u ? `<a class="pol" href="${esc(u)}" target="_blank" rel="noopener">Puri khabar ›</a>` : ''}</div>`;
+  });
+  el.innerHTML = h + '<p class="sub2" style="margin-top:14px">% = aaj ki chaal (khabar ke waqt). Sirf jaankari, advice nahi.</p>';
+}
+function render() { renderHead(); if (page === 'home') renderHome(); else if (page === 'pre') renderPre(); else if (page === 'mkt') renderMkt(); else if (page === 'wld') renderWld(); else if (page === 'rec') renderRec(); else if (page === 'acct') renderAcct(); try { navDots(); } catch (e) {} }
 function go(p) {
   const ft = document.querySelector('.foot'); if (ft) ft.hidden = p !== 'home';
-  page = p; ['home', 'rec', 'acct', 'guide'].forEach((x) => { $('p-' + x).hidden = x !== p; });
+  page = p; ['home', 'pre', 'mkt', 'wld', 'rec', 'acct', 'guide'].forEach((x) => { $('p-' + x).hidden = x !== p; });
+  if (p === 'pre' || p === 'mkt' || p === 'wld') { try { localStorage.setItem('m365_seen_' + p, String(Date.now())); } catch (e) {} }
   document.querySelectorAll('.bt').forEach((b) => { if (b.dataset.p === (p === 'guide' ? 'acct' : p)) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
   render(); window.scrollTo(0, 0);
   const pg = $('p-' + p); if (pg) { pg.classList.remove('pgin'); void pg.offsetWidth; pg.classList.add('pgin'); }
