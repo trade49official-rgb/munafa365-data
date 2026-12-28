@@ -2477,7 +2477,7 @@ function renderAcct() {
     <div class="agrp" style="margin-top:14px">
     ${row('out', 'Log out', 'Remove your details from this phone', 'data-lo="1"', '', 'r')}
     </div>
-    <p class="ver">Munafa365 · v123</p>`;
+    <p class="ver">Munafa365 · v124</p>`;
 }
 
 function openPage(h, back) {
@@ -2777,8 +2777,10 @@ function bellItems() {
   const out = [], cut = Date.now() - 3 * 864e5;
   (D.calls || []).filter((c) => !c.demo && (c.call === 'BUY' || isSell(c))).forEach((c) => { const t = tOf(c); if (t > cut) out.push({t, k: 'al', id: c.id, ic: 'bolt', tone: isSell(c) ? 'r' : 'g', tt: `${isSell(c) ? 'SELL' : 'BUY'} ${c.symbol}`, sub: c.headline || c.cat || '', sym: c.symbol}); });
   (D.preopen || []).forEach((x) => { const t = tsOf(x.news_date, x.news_time); if (t > cut) out.push({t, k: 'pre', ic: 'sun', tone: 'o', tt: `Pre-open: ${x.call} ${x.symbol}`, sub: x.headline || '', sym: x.symbol}); });
-  (D.feed || []).filter((f) => f.symbol === 'NIFTY').forEach((f) => { const t = tsOf(f.date, f.time); if (t > cut) out.push({t, k: 'mkt', ic: 'chart', tone: (f.dir === 'DOWN' || f.nifty_chg < 0) ? 'r' : 'g', tt: 'Nifty market news', sub: f.headline || ''}); });
-  (D.world || []).forEach((w) => { const t = tsOf(w.date, w.time); if (t > cut) out.push({t, k: 'wld', ic: 'globe', tone: 'b', tt: 'International news', sub: w.headline || ''}); });
+  // Nifty/World ab ghanti me nahi — sirf Market page par
+  if (0) (D.feed || []).filter((f) => f.symbol === 'NIFTY').forEach((f) => { const t = tsOf(f.date, f.time); if (t > cut) out.push({t, k: 'mkt', ic: 'chart', tone: (f.dir === 'DOWN' || f.nifty_chg < 0) ? 'r' : 'g', tt: 'Nifty market news', sub: f.headline || ''}); });
+  // Nifty/World ab ghanti me nahi — sirf Market page par
+  if (0) (D.world || []).forEach((w) => { const t = tsOf(w.date, w.time); if (t > cut) out.push({t, k: 'wld', ic: 'globe', tone: 'b', tt: 'International news', sub: w.headline || ''}); });
   return out.sort((a, b) => b.t - a.t).slice(0, 80);
 }
 function bellDot() { const nd = document.querySelector('.ib .nd'); if (!nd) return; const s = seenAt('bell'); nd.style.display = bellItems().some((x) => x.t > s) ? '' : 'none'; }
